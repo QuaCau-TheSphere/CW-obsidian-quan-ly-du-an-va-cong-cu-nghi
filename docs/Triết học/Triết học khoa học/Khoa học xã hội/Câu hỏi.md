@@ -1,6 +1,6 @@
 ---
 share: true
-updated: 2026-11-27T16:20
+updated: 2026-11-27T18:12
 created: 2026-11-19T20:56
 ---
 Khái niệm:: 
@@ -22,3 +22,7 @@ Body schema khác với mental model thế nào?
 
 Điều này khác gì với phương pháp treo ngoặc của Husserl? 
 Việc nhà trị liệu cố gắng trở thành một “tờ giấy trắng” có thể dẫn đến những rủi ro đạo đức và sự thiếu chân thật nào trong không gian đối thoại?
+
+Thao tác hóa khái niệm
+
+Giá trị của nội quan, cho điểm

@@ -2,7 +2,7 @@
 share: true
 updated: 2026-11-17T16:07
 ---
-Khái niệm:: 
+Khái niệm:: [Ý hướng](../Kh%C3%A1i%20ni%E1%BB%87m/%C3%9D%20h%C6%B0%E1%BB%9Bng.md), [Ý thức](../Kh%C3%A1i%20ni%E1%BB%87m/%C3%9D%20th%E1%BB%A9c.md)
 <% tp.file.cursor() %>
 
-Trích từ:: [Cơ sở triết học trong tâm lý học](C%C6%A1%20s%E1%BB%9F%20tri%E1%BA%BFt%20h%E1%BB%8Dc%20trong%20t%C3%A2m%20l%C3%BD%20h%E1%BB%8Dc.md)
+Nguồn:: [Bùi Văn Nam Sơn](B%C3%B9i%20V%C4%83n%20Nam%20S%C6%A1n.md)

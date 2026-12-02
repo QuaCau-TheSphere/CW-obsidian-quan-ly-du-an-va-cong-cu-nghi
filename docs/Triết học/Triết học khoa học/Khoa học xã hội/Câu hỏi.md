@@ -1,6 +1,6 @@
 ---
 share: true
-updated: 2026-11-27T18:12
+updated: 2026-12-02T11:14
 created: 2026-11-19T20:56
 ---
 Khái niệm:: 
@@ -26,3 +26,7 @@ Việc nhà trị liệu cố gắng trở thành một “tờ giấy trắng�
 Thao tác hóa khái niệm
 
 Giá trị của nội quan, cho điểm
+
+
+Trong toán học, việc danh từ hóa giúp ta phát hiện ra các cấu trúc mới. Như Dasein. Việc gọi là trí nhớ vẫn có giá trị. Các nghiên cứu khoa học dựa hoàn toàn thuần túy vào việc danh tf hóa, dán nhãn như trầm cảm thì có giá trị không?
+[❓Khoa học tự nhiên đi tìm nguyên nhân, không đi tìm lý do. Khoa học xã hội và nhân văn đi tìm lý do, không đi tìm nguyên nhân](../../Tri%E1%BA%BFt%20h%E1%BB%8Dc%20tri%E1%BA%BFt%20h%E1%BB%8Dc/%E2%9D%93Khoa%20h%E1%BB%8Dc%20t%E1%BB%B1%20nhi%C3%AAn%20%C4%91i%20t%C3%ACm%20nguy%C3%AAn%20nh%C3%A2n,%20kh%C3%B4ng%20%C4%91i%20t%C3%ACm%20l%C3%BD%20do.%20Khoa%20h%E1%BB%8Dc%20x%C3%A3%20h%E1%BB%99i%20v%C3%A0%20nh%C3%A2n%20v%C4%83n%20%C4%91i%20t%C3%ACm%20l%C3%BD%20do,%20kh%C3%B4ng%20%C4%91i%20t%C3%ACm%20nguy%C3%AAn%20nh%C3%A2n.md)

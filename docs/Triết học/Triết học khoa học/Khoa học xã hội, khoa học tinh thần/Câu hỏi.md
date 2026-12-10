@@ -35,3 +35,7 @@ Nếu việc phê phán quy giản luận loại trừ là hợp lý, vậy ph�
 Qualia liên quan gì đến sự hiểu?
 
 Thay vì dùng ý thân thể, khoa học hiện đại dùng muscle memory (ko nhớ phím L ở đâu, nhưng đưa tay vào là gõ được ngay), hoặc tính dẻo thần kinh (cây gậy chống ban đầu không quen, nhưng sau thành một phần của thân thể)
+
+Làm sao để biết một thứ có phải là dasein hay không? Chẳng hạn, khoa học sinh thái vẫn nói về việc đặt vào môi trường. Nhưng đó không phải là mạng lưới ý nghĩa 
+
+Cái búa không phải là một thứ có quảng tính. 

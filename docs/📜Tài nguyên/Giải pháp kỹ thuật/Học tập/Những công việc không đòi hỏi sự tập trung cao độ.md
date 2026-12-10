@@ -182,6 +182,6 @@ Nghe nhạc
 - Thông tin thô, cần nhìn liên tục: video chiến trường
 
 ### Thư giãn
-- Cần nhìn liên tục: du ký, game, thể thao cạnh tranh, video nhạc, phim, nghệ thuật 
-- Không cần nhìn liên tục: thể thao sức bền, phong cảnh, nhạc minh họa bằng trang
+- Cần nhìn liên tục: du ký, game, thể thao cạnh tranh, video nhạc, biểu diễn sân khấu vận động, phim, nghệ thuật 
+- Không cần nhìn liên tục: thể thao sức bền, phong cảnh, nhạc minh họa bằng trang, biểu diễn ngồi một chỗ
 - Không cần nhìn, ngắt lúc nào cũng được: nhạc

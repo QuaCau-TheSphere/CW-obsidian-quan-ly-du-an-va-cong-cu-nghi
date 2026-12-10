@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-08-09T12:43
-updated: 2026-12-10T16:52
+updated: 2026-12-10T21:46
 ---
 Mình tên là Lý Minh Nhật, hiện đang sống ở phường Vĩnh Hội, TP.HCM. Mình muốn ứng cử tham gia vào ban điều hành ABG Alumni vì mình thấy rằng ABG Alumni hướng đến gắn kết và chia sẻ nguồn lực trong cộng đồng, và nó trùng với những gì mình đã và đang làm trong nhiều năm qua. Nếu được chấp nhận thì mình có thể làm chúng dưới danh nghĩa ABG Alumni, từ đó dễ tiếp cận được các nguồn lực của ABG Alumni hơn cũng như phục vụ cho ABG Alumni được tốt hơn.
 
@@ -28,23 +28,19 @@ Xung quanh mỗi cá nhân luôn có những nguồn lực tiềm tàng mà mộ
 
 Khi một người giàu có thì những mạng lưới mà họ tham gia vào cũng sẽ giàu có theo. Nguồn lực trong ABG Alumni giàu có là bởi mỗi thành viên cảm thấy nguồn lực của mình giàu có.
 
-Việc nhìn nhận các nhu cầu của bản thân cũng giúp ta trung thực
+Trên trang web của ABG Alumni, mục [Thành viên](https://www.abgalumni.vn/members) có thể xem là một hình thức để thành viên ghi chép nhu cầu và nguồn lực của bản thân, tuy nhiên chúng chưa tạo điều kiện để có các *cuộc thảo luận sâu ngay tại chỗ* về các thông tin đó. Việc có được các cuộc thảo luận sâu này là cần thiết để nhìn ra được những điều ta không biết là ta không biết. Chúng không chỉ cho người tham gia có thêm các từ khóa hoặc mối quan hệ để tiếp cận được các nguồn tài nguyên giúp giải quyết nhu cầu của họ, mà thậm chí còn có thể giúp họ vỡ ra thêm những nhu cầu và tài nguyên mà họ không nghĩ ra là mình đang có. Kể cả khi không có ai có nguồn lực để hỗ trợ, thì việc có được buổi thảo luận cũng giúp người muốn giúp lưu ý hơn, khi họ có nguồn lực thì sẽ đưa thông tin sau.
 
-Trên trang web của ABG Alumni, trang [Thành viên](https://www.abgalumni.vn/members) có thể xem là một hình thức để thành viên ghi chép nhu cầu và nguồn lực của bản thân, tuy nhiên chúng chưa tạo điều kiện để có các *cuộc thảo luận sâu* giữa các thành viên với nhau. Việc có được các cuộc thảo luận sâu này sẽ giúp ta nhìn ra được những điều ta không biết là ta không biết. Chúng không chỉ cho người tham gia có thêm các từ khóa hoặc mối quan hệ để tiếp cận được các nguồn tài nguyên giúp giải quyết nhu cầu của họ, mà thậm chí còn có thể giúp họ vỡ ra thêm những nhu cầu và tài nguyên mà họ không nghĩ ra là mình đang có.
+Mục [Kiếm kèo kết nối](https://www.abgalumni.vn/request) có thể dùng để tìm người thảo luận về các nhu cầu của bản thân, nhưng nó lại chỉ tập trung vào công việc hoặc hẹn hò, trong khi (1) chúng chỉ chiếm một phần trong cuộc sống, và (2) đã có rất nhiều nền tảng khác làm tốt hơn thế. Nó cũng không tạo điều kiện để người sẵn sàng hỗ trợ phản hồi ngay vào nhu cầu của từng người.
 
 ### Tổ chức các buổi học tập lẫn nhau hoặc giới thiệu về các hoạt động của từng cá nhân
-Từ dữ liệu về các nhu cầu và nguồn lực được ghi nhận, ta có thể tổ chức các buổi thảo luận chung về một chủ đề nào đó. Đó có thể là các buổi học tập lẫn nhau, hoặc giới thiệu sâu về dự án của nhau. Một cách nào đó, cũng có thể xem các buổi này là các buổi [Làm sao để có một buổi khai vấn (mentor) tốt?](../../%F0%9F%93%9CT%C3%A0i%20nguy%C3%AAn/Gi%E1%BA%A3i%20ph%C3%A1p%20k%E1%BB%B9%20thu%E1%BA%ADt/H%E1%BB%8Dc%20t%E1%BA%ADp/L%C3%A0m%20sao%20%C4%91%E1%BB%83%20c%C3%B3%20m%E1%BB%99t%20bu%E1%BB%95i%20khai%20v%E1%BA%A5n%20(mentor)%20t%E1%BB%91t.md). Số lượng tham gia không cần nhiều. 
+Từ dữ liệu về các nhu cầu và nguồn lực được ghi nhận, ta có thể tổ chức các buổi thảo luận chung về một chủ đề nào đó. Đó có thể là các buổi chuyên đề, khai vấn hoặc giới thiệu và thảo luận về dự án của nhau. Số lượng tham gia không cần nhiều. 
 
-Trên trang web của ABG Alumni, trang [Hoạt động](https://www.abgalumni.vn/events) được sinh ra để khởi xướng các buổi như vậy. Tuy nhiên nó chưa được cá nhân hóa với nhu cầu mà thành viên đang có. Người có nguồn lực hiếm có cũng chưa biết được có ai có nhu cầu với nguồn lực của mình hay không để quảng cáo, hoặc họ cũng không có nhu cầu quảng cáo. Trang [Kiếm kèo kết nối](https://www.abgalumni.vn/request) thì lại chỉ tập trung vào công việc hoặc hẹn hò, trong khi (1) chúng chỉ chiếm một phần, và (2) có rất nhiều trang làm tốt hơn thế.
+Trên trang web của ABG Alumni, mục [Hoạt động](https://www.abgalumni.vn/events) được tạo ra để khởi xướng các buổi như vậy. Tuy nhiên mình nghĩ trang tổng hợp danh sách hoạt động ít đem lại cảm giác hữu ích khi việc liệt kê các đề xuất chưa được cá nhân hóa với nhu cầu người dùng. Chẳng hạn, hiện tại nó đang bị áp đảo bởi các đề xuất trong mảng giáo dục, trong khi mình không quan tâm nhiều đến nó lắm. Các sự kiện do thành viên ABG Alumni khởi xướng mình có tham gia một phần là có sự bàn tán ở Facebook và Zalo để mình có thêm nhiều dịp cân nhắc hơn. Như vậy thì chưa rõ việc đăng sự kiện ở đây có ích lợi gì hơn so với các nền tảng đã phổ biến khác. Ở đó thuật toán sẽ giúp họ tiếp cận được nhiều người quan tâm hơn. Trong khi với những dữ liệu về nhu cầu và nguồn lực từ các thành viên, ta có thể chủ động gợi ý người có nguồn lực khởi xướng hoạt động. Không phải ai cũng có nhu cầu chủ động khởi xướng buổi chia sẻ; có khi họ phải thấy có người cần thì mới bắt đầu cân nhắc. Mà có khi những người như vậy đem lại giá trị thảo luận cao hơn là các buổi được khởi xướng cho số đông.
 
 ### Hỗ trợ các cá nhân, tổ chức xây dựng hệ thống kết nối nguồn lực với các cá nhân, tổ chức khác và với các hệ thống của họ
 Bởi vì mỗi cá nhân đều là thành viên của nhiều mạng lưới khác nhau, nên các mối quan hệ cá nhân là một mạng lưới các mạng lưới ở dạng thô sơ. Với mạng lưới các cá nhân, tổ chức cũng tương tự như vậy. Để các mạng lưới các mạng lưới này hoạt động hiệu quả hơn, hệ thống quản lý dữ liệu của từng người phải giúp ta sử dụng và đóng góp dữ liệu vào các mạng lưới một cách dễ dàng. Nếu có thể làm việc đó tự động thì càng tốt.
 
-Chẳng hạn, mình thấy ban điều hành cũ có ý tưởng xây dựng [Cổng thông tin Doanh nghiệp & Sản phẩm của thành viên ABG Alumni](https://www.abgalumni.vn/proposals/cong-thong-tin-doanh-nghiep-san-pham-cua-thanh-vien-abg-alumni). Tuy mình mong ý tưởng này thành công, mình phải thừa nhận là nếu mình là doanh nghiệp hay khách hàng thì mình sẽ lên những nơi khác để đăng bài hoặc tìm sản phẩm trước. Mình đã thấy có vô vàn ý tưởng tương tự, và chúng đều chết yểu với những thông tin lỗi thời. Mình nghĩ chỉ những ai thực sự gắn bó với ABG Alumni hoặc có ích lợi rất lớn thì mới truy cập vào đây, còn không thì có vô số lựa chọn khác tốt hơn.
-
-Mình nghĩ cách phát triển nó bền vững nhất là giúp người đăng không phải mất công mà vẫn đăng được. Tức là nó phải hỗ trợ họ tự động hóa việc đăng bài và thu thập dữ liệu. Còn nếu không thì nó sẽ lại trở thành một silo thông tin như vô số các silo thông tin khác.
-
-[Từ việc phá vỡ silo thông tin và sử dụng hiệu quả các nguồn lực cộng đồng, đến hệ thống quản lý niềm tin và nền kinh tế không dùng tiền: vai trò của các phần mềm dẻo lưu dữ liệu tại máy người dùng và ở định dạng đơn giản](../M%C3%B4%20t%E1%BA%A3%20d%E1%BB%B1%20%C3%A1n.md)
+Ý tưởng [Cổng thông tin Doanh nghiệp & Sản phẩm của thành viên ABG Alumni](https://www.abgalumni.vn/proposals/cong-thong-tin-doanh-nghiep-san-pham-cua-thanh-vien-abg-alumni) cũng gần giống như vậy. Tuy nhiên nếu mình là doanh nghiệp thì mình sẽ lên những nơi khác để đăng bài, chứ ở đây khả năng kiếm được khách không cao. Nếu có đăng thì cũng chỉ đăng một lần chứ không chăm chút, cập nhật sản phẩm. Kết quả là cổng thông tin sẽ chết yểu với những thông tin lỗi thời. Nên có lẽ cách phát triển nó bền vững nhất là giúp người đăng không phải mất công mà vẫn đăng được. Tức là nó phải hỗ trợ họ tự động hóa việc đăng bài và thu thập dữ liệu. Còn nếu không thì nó sẽ lại trở thành một silo thông tin như vô số các silo thông tin khác. Việc mình không đăng bài này trên Google Docs cũng là vì lý do đó.
 
 ### Lập một quỹ chung cho nhau
 Các dự án cá nhân luôn có nguy cơ bị gác lại để ưu tiên việc mưu sinh. Để hỗ trợ các thành viên tiếp cận nguồn vốn, xây dựng thói quen tiết kiệm và tăng cường khả năng tự chủ tài chính được tốt hơn, ABG Alumni có thể lập một quỹ tín dụng vi mô. Có thể tham khảo mô hình từ [Quỹ Đồng Hành](https://docs.google.com/document/u/0/d/1A5eW3CkKm55YSxaODh50mr_DDLG0ssM9DTOt3emef5I).
@@ -58,8 +54,10 @@ Giai đoạn 1: Liệt kê các giả định, khai phá những điều mình k
 
 Giai đoạn 2: Làm các hoạt động cụ thể
 
-## Hướng phát triển khác
-Dương Đức Lâm cho sinh viên
+## Một số khung lý thuyết
+- Hiện tại thì biết có anh Dương Đức Lâm là có làm về lĩnh vực này. Đây cũng có thể trở thành đề tài cho sinh viên nghiên cứu
+- Công tác xã hội, 
+- **Kinh tế quà tặng**
 
 ## Quan điểm, triết lý, cách nhìn, cách tiếp cận
 Về việc kết nối:

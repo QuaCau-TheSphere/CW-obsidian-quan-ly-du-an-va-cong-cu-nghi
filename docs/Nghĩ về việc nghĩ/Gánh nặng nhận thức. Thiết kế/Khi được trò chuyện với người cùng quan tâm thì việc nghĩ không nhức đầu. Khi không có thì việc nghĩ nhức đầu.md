@@ -1,10 +1,13 @@
 ---
 share: true
 created: 2024-09-03T19:27
-updated: 2026-06-22T09:48
+updated: 2026-12-10T15:33
 ---
 Khái niệm:: [Nhức đầu](../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/Nh%E1%BA%ADn%20th%E1%BB%A9c/G%C3%A1nh%20n%E1%BA%B7ng%20nh%E1%BA%ADn%20th%E1%BB%A9c.md)
-Lý do:: [Việc nghe - nói tốn ít năng lượng hơn là đọc - viết](./Vi%E1%BB%87c%20nghe%20-%20n%C3%B3i%20t%E1%BB%91n%20%C3%ADt%20n%C4%83ng%20l%C6%B0%E1%BB%A3ng%20h%C6%A1n%20l%C3%A0%20%C4%91%E1%BB%8Dc%20-%20vi%E1%BA%BFt.md)
+Lý do:: [Việc đọc, viết đem lại hiệu quả về mặt nội dung hơn là nghe, nói, nhưng lại tốn năng lượng để bắt đầu hơn](./Vi%E1%BB%87c%20%C4%91%E1%BB%8Dc,%20vi%E1%BA%BFt%20%C4%91em%20l%E1%BA%A1i%20hi%E1%BB%87u%20qu%E1%BA%A3%20v%E1%BB%81%20m%E1%BA%B7t%20n%E1%BB%99i%20dung%20h%C6%A1n%20l%C3%A0%20nghe,%20n%C3%B3i,%20nh%C6%B0ng%20l%E1%BA%A1i%20t%E1%BB%91n%20n%C4%83ng%20l%C6%B0%E1%BB%A3ng%20%C4%91%E1%BB%83%20b%E1%BA%AFt%20%C4%91%E1%BA%A7u%20h%C6%A1n.md)
 [Bản chất của việc hợp tác xã hội không nằm ở mỗi chuyện làm nhẹ gánh nặng của nhau, mà còn là chuyện sắp xếp làm sao để có thể đẩy gánh nặng sang cho nhau mà không ai cảm thấy áy náy](./B%E1%BA%A3n%20ch%E1%BA%A5t%20c%E1%BB%A7a%20vi%E1%BB%87c%20h%E1%BB%A3p%20t%C3%A1c%20x%C3%A3%20h%E1%BB%99i%20kh%C3%B4ng%20n%E1%BA%B1m%20%E1%BB%9F%20m%E1%BB%97i%20chuy%E1%BB%87n%20l%C3%A0m%20nh%E1%BA%B9%20g%C3%A1nh%20n%E1%BA%B7ng%20c%E1%BB%A7a%20nhau,%20m%C3%A0%20c%C3%B2n%20l%C3%A0%20chuy%E1%BB%87n%20s%E1%BA%AFp%20x%E1%BA%BFp%20l%C3%A0m%20sao%20%C4%91%E1%BB%83%20c%C3%B3%20th%E1%BB%83%20%C4%91%E1%BA%A9y%20g%C3%A1nh%20n%E1%BA%B7ng%20sang%20cho%20nhau%20m%C3%A0%20kh%C3%B4ng%20ai%20c%E1%BA%A3m%20th%E1%BA%A5y%20%C3%A1y%20n%C3%A1y.md)
 [Việc chất vấn quan điểm của mình dễ dàng hơn nhiều khi có ai đó nói ra sự chất vấn đó](./Vi%E1%BB%87c%20ch%E1%BA%A5t%20v%E1%BA%A5n%20quan%20%C4%91i%E1%BB%83m%20c%E1%BB%A7a%20m%C3%ACnh%20d%E1%BB%85%20d%C3%A0ng%20h%C6%A1n%20nhi%E1%BB%81u%20khi%20c%C3%B3%20ai%20%C4%91%C3%B3%20n%C3%B3i%20ra%20s%E1%BB%B1%20ch%E1%BA%A5t%20v%E1%BA%A5n%20%C4%91%C3%B3.md)
+[Mỗi một thắc mắc đều làm tăng thêm khối lượng nhận thức mà chúng ta có trong tâm trí, qua đó làm phân tán sự tập trung của ta khỏi thứ mà ta định làm](./T%C3%ACm%20ki%E1%BA%BFm%20th%C3%B4ng%20tin/M%E1%BB%97i%20m%E1%BB%99t%20th%E1%BA%AFc%20m%E1%BA%AFc%20%C4%91%E1%BB%81u%20l%C3%A0m%20t%C4%83ng%20th%C3%AAm%20kh%E1%BB%91i%20l%C6%B0%E1%BB%A3ng%20nh%E1%BA%ADn%20th%E1%BB%A9c%20m%C3%A0%20ch%C3%BAng%20ta%20c%C3%B3%20trong%20t%C3%A2m%20tr%C3%AD,%20qua%20%C4%91%C3%B3%20l%C3%A0m%20ph%C3%A2n%20t%C3%A1n%20s%E1%BB%B1%20t%E1%BA%ADp%20trung%20c%E1%BB%A7a%20ta%20kh%E1%BB%8Fi%20th%E1%BB%A9%20m%C3%A0%20ta%20%C4%91%E1%BB%8Bnh%20l%C3%A0m.md)
+[Thật khó để nghe thấy sự nghĩ của chính mình](../M%C3%B4i%20tr%C6%B0%E1%BB%9Dng%20ngh%C4%A9,%20nh%E1%BA%ADn%20th%E1%BB%A9c%20t%C4%83ng%20c%C6%B0%E1%BB%9Dng/Th%E1%BA%ADt%20kh%C3%B3%20%C4%91%E1%BB%83%20nghe%20th%E1%BA%A5y%20s%E1%BB%B1%20ngh%C4%A9%20c%E1%BB%A7a%20ch%C3%ADnh%20m%C3%ACnh.md)
+
 Nguồn:: [Tự ngẫm nghĩ, trải nghiệm](../../%CE%9E%20Meta/Ngu%E1%BB%93n/T%E1%BB%B1%20ng%E1%BA%ABm%20ngh%C4%A9,%20tr%E1%BA%A3i%20nghi%E1%BB%87m.md)

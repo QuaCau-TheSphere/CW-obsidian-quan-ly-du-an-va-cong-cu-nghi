@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-10-28T22:40
-updated: 2026-11-19T15:31
+updated: 2026-12-03T12:01
 title: 📐 Dự án
 ---
 > [!info] Bài chi tiết
@@ -38,6 +38,9 @@ Nhà nghiên cứu
 
 ## Giả định
 ## Các hoạt động chính
+### Vận động chính sách
+[Một số suy nghĩ sau khi tham gia hội thảo định hướng về phát triển ngành công nghệ số](../%F0%9F%93%9CT%C3%A0i%20nguy%C3%AAn/Gi%E1%BA%A3i%20ph%C3%A1p%20k%E1%BB%B9%20thu%E1%BA%ADt/Ph%E1%BA%A7n%20m%E1%BB%81m%20l%C3%A0m%20vi%E1%BB%87c%20nh%C3%B3m%20(groupware)/H%E1%BB%87%20th%E1%BB%91ng%20th%C3%B4ng%20tin/M%E1%BB%99t%20s%E1%BB%91%20suy%20ngh%C4%A9%20sau%20khi%20tham%20gia%20h%E1%BB%99i%20th%E1%BA%A3o%20%C4%91%E1%BB%8Bnh%20h%C6%B0%E1%BB%9Bng%20v%E1%BB%81%20ph%C3%A1t%20tri%E1%BB%83n%20ng%C3%A0nh%20c%C3%B4ng%20ngh%E1%BB%87%20s%E1%BB%91.md)
+
 ### Xây dựng các kho tài nguyên chung
 - Làm khảo sát về kho địa điểm gặp mặt cho người làm phi lợi nhuận, các ý tưởng kiếm tiền
 - Thảo luận với các đối tác về việc xây dựng mạng kết nối nhu cầu (của riêng họ hoặc tham gia vào hệ thống chung)

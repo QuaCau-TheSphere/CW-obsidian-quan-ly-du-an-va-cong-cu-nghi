@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-09-19T16:15
-updated: 2026-11-26T13:55
+updated: 2026-12-08T14:51
 ---
 Khái niệm:: [Hiệu quả](../../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/Hi%E1%BB%87u%20qu%E1%BA%A3.md), [Kiến thức, tri thức](../../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/Ki%E1%BA%BFn%20th%E1%BB%A9c,%20tri%20th%E1%BB%A9c.md)
 
@@ -17,5 +17,8 @@ Nếu họ biết rõ mình cần gì. Thứ hoang mang chỉ là vấn đề ko
 Liệt kê các nhu cầu của họ trước khi đến, rồi chấm điểm thỏa mãn các nhu cầu đó
 
 
-[Một số suy nghĩ về một buổi chuyên đề về dữ liệu trong giáo dục](../../../H%E1%BB%87%20h%C3%ACnh%20nghi%C3%AAn%20c%E1%BB%A9u/Ph%C6%B0%C6%A1ng%20ph%C3%A1p%20lu%E1%BA%ADn/%C4%90%E1%BB%8Bnh%20l%C6%B0%E1%BB%A3ng/M%E1%BB%99t%20s%E1%BB%91%20suy%20ngh%C4%A9%20v%E1%BB%81%20m%E1%BB%99t%20bu%E1%BB%95i%20chuy%C3%AAn%20%C4%91%E1%BB%81%20v%E1%BB%81%20d%E1%BB%AF%20li%E1%BB%87u%20trong%20gi%C3%A1o%20d%E1%BB%A5c.md)
-[❓Các dự án giáo dục đo lường mức độ thành công của mình thế nào](../../../H%E1%BB%87%20h%C3%ACnh%20nghi%C3%AAn%20c%E1%BB%A9u/Ph%C6%B0%C6%A1ng%20ph%C3%A1p%20lu%E1%BA%ADn/%C4%90%E1%BB%8Bnh%20l%C6%B0%E1%BB%A3ng/%E2%9D%93C%C3%A1c%20d%E1%BB%B1%20%C3%A1n%20gi%C3%A1o%20d%E1%BB%A5c%20%C4%91o%20l%C6%B0%E1%BB%9Dng%20m%E1%BB%A9c%20%C4%91%E1%BB%99%20th%C3%A0nh%20c%C3%B4ng%20c%E1%BB%A7a%20m%C3%ACnh%20th%E1%BA%BF%20n%C3%A0o.md)
+[Một số suy nghĩ về một buổi chuyên đề về dữ liệu trong giáo dục](../../../Ph%C6%B0%C6%A1ng%20ph%C3%A1p%20lu%E1%BA%ADn/%C4%90%E1%BB%8Bnh%20l%C6%B0%E1%BB%A3ng/M%E1%BB%99t%20s%E1%BB%91%20suy%20ngh%C4%A9%20v%E1%BB%81%20m%E1%BB%99t%20bu%E1%BB%95i%20chuy%C3%AAn%20%C4%91%E1%BB%81%20v%E1%BB%81%20d%E1%BB%AF%20li%E1%BB%87u%20trong%20gi%C3%A1o%20d%E1%BB%A5c.md)
+[❓Các dự án giáo dục đo lường mức độ thành công của mình thế nào](../../../Ph%C6%B0%C6%A1ng%20ph%C3%A1p%20lu%E1%BA%ADn/%C4%90%E1%BB%8Bnh%20l%C6%B0%E1%BB%A3ng/%E2%9D%93C%C3%A1c%20d%E1%BB%B1%20%C3%A1n%20gi%C3%A1o%20d%E1%BB%A5c%20%C4%91o%20l%C6%B0%E1%BB%9Dng%20m%E1%BB%A9c%20%C4%91%E1%BB%99%20th%C3%A0nh%20c%C3%B4ng%20c%E1%BB%A7a%20m%C3%ACnh%20th%E1%BA%BF%20n%C3%A0o.md)
+[Nỗi ám ảnh với sự hiệu quả có thể đến từ nỗi sợ chết](../../../Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n,%20ph%C3%A1t%20tri%E1%BB%83n%20s%E1%BA%A3n%20ph%E1%BA%A9m,%20x%C3%A2y%20d%E1%BB%B1ng%20t%E1%BB%95%20ch%E1%BB%A9c/C%C3%B4ng%20vi%E1%BB%87c/T%E1%BB%91i%20%C6%B0u%20ho%C3%A1/N%E1%BB%97i%20%C3%A1m%20%E1%BA%A3nh%20v%E1%BB%9Bi%20s%E1%BB%B1%20hi%E1%BB%87u%20qu%E1%BA%A3%20c%C3%B3%20th%E1%BB%83%20%C4%91%E1%BA%BFn%20t%E1%BB%AB%20n%E1%BB%97i%20s%E1%BB%A3%20ch%E1%BA%BFt.md)
+[Làm sao tận dụng hiệu quả thời gian họp trực tiếp](./L%C3%A0m%20sao%20t%E1%BA%ADn%20d%E1%BB%A5ng%20hi%E1%BB%87u%20qu%E1%BA%A3%20th%E1%BB%9Di%20gian%20h%E1%BB%8Dp%20tr%E1%BB%B1c%20ti%E1%BA%BFp.md)
+[Sự hiệu quả của các dự án kết nối nguồn lực](../../../C%E1%BB%99ng%20%C4%91%E1%BB%93ng,%20h%E1%BB%87%20sinh%20th%C3%A1i,%20h%E1%BB%87%20ph%E1%BB%A9c%20h%E1%BB%A3p/H%E1%BB%87%20sinh%20th%C3%A1i/S%E1%BB%B1%20hi%E1%BB%87u%20qu%E1%BA%A3%20c%E1%BB%A7a%20c%C3%A1c%20d%E1%BB%B1%20%C3%A1n%20k%E1%BA%BFt%20n%E1%BB%91i%20ngu%E1%BB%93n%20l%E1%BB%B1c.md)

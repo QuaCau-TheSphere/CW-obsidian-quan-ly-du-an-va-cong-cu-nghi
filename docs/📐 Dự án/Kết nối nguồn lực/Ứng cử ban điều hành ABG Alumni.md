@@ -1,10 +1,9 @@
 ---
 share: true
 created: 2026-08-09T12:43
-updated: 2026-12-11T18:38
+updated: 2026-12-11T19:41
 ---
 Mình tên là Lý Minh Nhật, hiện đang sống ở phường Vĩnh Hội, TP.HCM. Mình muốn ứng cử tham gia vào ban điều hành ABG Alumni vì mình thấy rằng ABG Alumni hướng đến gắn kết và chia sẻ nguồn lực trong cộng đồng, và nó trùng với những gì mình đã và đang làm trong nhiều năm qua. Nếu được chấp nhận thì mình có thể làm chúng dưới danh nghĩa ABG Alumni, từ đó dễ tiếp cận được các nguồn lực của ABG Alumni hơn cũng như phục vụ cho ABG Alumni được tốt hơn.
-
 
 Để hiểu thêm về các nguồn lực, nhu cầu, công việc đang làm, cách làm việc, CV của mình, bạn có thể xem tại [Mục lục về Nhật](https://doi-thoai.fly.dev/7J.7S.1).
 

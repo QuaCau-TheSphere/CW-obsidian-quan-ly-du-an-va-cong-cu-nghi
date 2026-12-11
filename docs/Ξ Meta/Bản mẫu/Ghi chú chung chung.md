@@ -3,7 +3,7 @@ share: true
 created: <% tp.date.now("YYYY-MM-DDTHH:mm" ) %>
 updated: <% tp.date.now("YYYY-MM-DDTHH:mm" ) %>
 ---
-Khái niệm:: [Heidegger](../Kh%C3%A1i%20ni%E1%BB%87m/Heidegger.md), [Dasein](../Kh%C3%A1i%20ni%E1%BB%87m/Dasein.md)
+Khái niệm:: [Nhận thức](../Kh%C3%A1i%20ni%E1%BB%87m/Nh%E1%BA%ADn%20th%E1%BB%A9c/index.md)
 <% tp.file.cursor() %>
 
-Nguồn:: [Bùi Văn Nam Sơn](../Ngu%E1%BB%93n/B%C3%B9i%20V%C4%83n%20Nam%20S%C6%A1n.md)
+Trích từ:: [Cơ sở triết học trong tâm lý học](C%C6%A1%20s%E1%BB%9F%20tri%E1%BA%BFt%20h%E1%BB%8Dc%20trong%20t%C3%A2m%20l%C3%BD%20h%E1%BB%8Dc.md)

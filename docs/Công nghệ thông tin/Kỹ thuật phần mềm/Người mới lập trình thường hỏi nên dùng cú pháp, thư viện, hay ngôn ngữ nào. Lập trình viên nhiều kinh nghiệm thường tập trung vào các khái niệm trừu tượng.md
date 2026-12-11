@@ -3,7 +3,7 @@ share: true
 created: 2023-05-26T14:51
 updated: 2026-05-12T23:39
 ---
-[Lập trình thực ra là dùng ẩn dụ](../T%C6%B0%C6%A1ng%20t%C3%A1c%20ng%C6%B0%E1%BB%9Di%20-%20m%C3%A1y/L%E1%BA%ADp%20tr%C3%ACnh%20th%E1%BB%B1c%20ra%20l%C3%A0%20d%C3%B9ng%20%E1%BA%A9n%20d%E1%BB%A5.md)
+[Lập trình thực ra là một chồng các ẩn dụ xếp chồng lên nhau](../T%C6%B0%C6%A1ng%20t%C3%A1c%20ng%C6%B0%E1%BB%9Di%20-%20m%C3%A1y/L%E1%BA%ADp%20tr%C3%ACnh%20th%E1%BB%B1c%20ra%20l%C3%A0%20m%E1%BB%99t%20ch%E1%BB%93ng%20c%C3%A1c%20%E1%BA%A9n%20d%E1%BB%A5%20x%E1%BA%BFp%20ch%E1%BB%93ng%20l%C3%AAn%20nhau.md)
 
 Nguồn:: [Maggie Appleton](../../%CE%9E%20Meta/Ngu%E1%BB%93n/M%C3%B4i%20tr%C6%B0%E1%BB%9Dng%20ngh%C4%A9,%20nh%E1%BA%ADn%20th%E1%BB%A9c%20t%C4%83ng%20c%C6%B0%E1%BB%9Dng/Maggie%20Appleton.md), [MA 12: Maggie Appleton on Embodiment Through Metaphors - Maintainers Anonymous](https://maintainersanonymous.com/metaphor/#t=46:08)
 

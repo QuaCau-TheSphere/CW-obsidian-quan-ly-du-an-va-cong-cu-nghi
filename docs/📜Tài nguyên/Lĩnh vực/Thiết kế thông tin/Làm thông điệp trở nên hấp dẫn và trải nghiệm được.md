@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2025-05-26T19:55
-updated: 2026-12-10T22:14
+updated: 2026-12-11T16:27
 description: Ngoài việc viết ra thì còn có thể làm được những gì?
 aliases:
   - Ảnh minh họa

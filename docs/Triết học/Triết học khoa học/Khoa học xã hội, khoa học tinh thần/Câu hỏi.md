@@ -1,6 +1,6 @@
 ---
 share: true
-updated: 2026-12-11T12:51
+updated: 2026-12-13T00:42
 created: 2026-11-19T20:56
 ---
 Khái niệm:: 
@@ -42,3 +42,5 @@ Cái búa không phải là một thứ có quảng tính.
 
 
 [Lập trình thực ra là một chồng các ẩn dụ xếp chồng lên nhau](../../../C%C3%B4ng%20ngh%E1%BB%87%20th%C3%B4ng%20tin/T%C6%B0%C6%A1ng%20t%C3%A1c%20ng%C6%B0%E1%BB%9Di%20-%20m%C3%A1y/L%E1%BA%ADp%20tr%C3%ACnh%20th%E1%BB%B1c%20ra%20l%C3%A0%20m%E1%BB%99t%20ch%E1%BB%93ng%20c%C3%A1c%20%E1%BA%A9n%20d%E1%BB%A5%20x%E1%BA%BFp%20ch%E1%BB%93ng%20l%C3%AAn%20nhau.md)
+
+PHuong pháp để phân tích hiện tuongwj à gì?

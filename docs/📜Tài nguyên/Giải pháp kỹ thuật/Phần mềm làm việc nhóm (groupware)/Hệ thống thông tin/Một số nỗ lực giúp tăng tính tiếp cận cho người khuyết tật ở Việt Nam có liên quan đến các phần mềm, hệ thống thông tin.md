@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2025-07-14T15:00
-updated: 2026-11-27T16:45
+updated: 2026-12-13T13:06
 ---
 Lĩnh vực:: [Thiết kế hòa nhập](../../../L%C4%A9nh%20v%E1%BB%B1c/Thi%E1%BA%BFt%20k%E1%BA%BF%20h%C3%B2a%20nh%E1%BA%ADp/index.md)
 
@@ -13,6 +13,8 @@ Lĩnh vực:: [Thiết kế hòa nhập](../../../L%C4%A9nh%20v%E1%BB%B1c/Thi%E1
 [Luật Người khuyết tật cần bản "cập nhật" cho kỷ nguyên số](https://daibieunhandan.vn/luat-nguoi-khuyet-tat-can-ban-cap-nhat-cho-ky-nguyen-so-10442424.html)
 
 Trước đây có bản đồ tiếp cận D.Map hướng đến việc thu thập những địa điểm phù hợp cho người khuyết tật nhưng dự án đã thất bại. [Kho địa điểm để chọn nơi gặp mặt](../../H%E1%BA%ADu%20c%E1%BA%A7n/N%C6%A1i%20g%E1%BA%B7p%20m%E1%BA%B7t%20tr%E1%BB%B1c%20ti%E1%BA%BFp/index.md) được ra đời để giải quyết những vấn đề nó không giải quyết được. Đọc [Lý do ra đời kho địa điểm để chọn nơi gặp mặt, và hệ quả của những lý do đó](../../H%E1%BA%ADu%20c%E1%BA%A7n/N%C6%A1i%20g%E1%BA%B7p%20m%E1%BA%B7t%20tr%E1%BB%B1c%20ti%E1%BA%BFp/L%C3%BD%20do%20ra%20%C4%91%E1%BB%9Di%20v%C3%A0%20h%E1%BB%87%20qu%E1%BA%A3.md) để hiểu rõ hơn.
+
+[MỖI ỨNG DỤNG CUNG CẤP NHỮNG... - Vì Một Hà Nội Đáng Sống](https://www.facebook.com/share/p/1ELxJjySgG/)
 
 ## Khuyết tật vận động
 [DRD TUYỂN DỤNG TƯ VẤN HỆ THỐNG QUẢN LÝ DỮ LIỆU VỀ NGƯỜI KHUYẾT TẬT VÀ ĐỐI TÁC](https://www.drdvietnam.org/vi/viec-lam-tin-hoat-dong/19270-drd-tuyen-dung-tu-van-he-thong-quan-ly-du-lieu-ve-nguoi-khuyet-tat-va-doi-tac.html)

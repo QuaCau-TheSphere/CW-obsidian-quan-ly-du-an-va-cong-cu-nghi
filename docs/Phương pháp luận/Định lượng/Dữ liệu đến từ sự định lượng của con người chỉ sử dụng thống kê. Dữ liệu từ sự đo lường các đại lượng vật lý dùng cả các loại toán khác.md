@@ -548,3 +548,6 @@ Sự không chính xác của dữ liệu có là gì, khi mà ta có rất nhi�
 tức là dù thuật toán đã dự đoán được sự nổi loạn của người dùng, thì sự nổi loạn đó cũng thể hiện là mình ko bị thuật toán kiếm soát?
 anh nghĩ là nó thể hiện sự thành công của thuật toán. Nhưng cũng có thể xem là lúc đó nó cũng đã thành công trong việc phục vụ con người chứ ko phải kiểm soát con người :-?
 hiện tại thì thuật toán vẫn còn phục vụ tư bản, nên sự phản kháng chắc vẫn đc xem là thất bại của thuật toán. Để gọi là nó thành công thì chắc nó phải ko phục vụ tư bản?
+
+Điều gì ở dữ liệu mà kể cả khi đã tính đến xác suất thống kê vẫn chưa đủ để tránh được các vấn đề của dữ liệu?
+Thứ gì mô hình dự đoán khác với quan sát thì thành x

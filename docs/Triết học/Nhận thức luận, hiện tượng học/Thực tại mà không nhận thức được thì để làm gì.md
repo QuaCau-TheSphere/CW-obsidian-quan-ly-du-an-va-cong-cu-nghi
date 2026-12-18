@@ -1,9 +1,9 @@
 ---
 share: true
 created: 2025-06-07T20:18
-updated: 2026-12-08T13:25
+updated: 2026-12-11T20:17
 ---
-Khái niệm:: 
+Khái niệm:: [Nhận thức](../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/Nh%E1%BA%ADn%20th%E1%BB%A9c/index.md), [Thực tại](../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/Th%E1%BB%B1c%20t%E1%BA%A1i.md)
 Nếu nhận biết được thì tức là có thật 
 Khoa học là phải có lý thuyết, quan sát, kinh nghiệm được. Khoa học là sự hội tụ giữa cảm tính và lý tính
 
@@ -13,7 +13,7 @@ Thực tại cảm tính: Thực tại gắn liền với nhận thức cảm t�
 
 Thực tại lý tính: tư duy, logic, suy luận, lý thuyết
 
-Tư duy là dựa trên tri thức tiên nghiệm, sau đó dùng trải nghiệm để tạo ra tri thức hậu nghiệm
+[Tư duy là dựa trên tri thức tiên nghiệm, sau đó dùng trải nghiệm để tạo ra tri thức hậu nghiệm](./T%C6%B0%20duy%20l%C3%A0%20d%E1%BB%B1a%20tr%C3%AAn%20tri%20th%E1%BB%A9c%20ti%C3%AAn%20nghi%E1%BB%87m,%20sau%20%C4%91%C3%B3%20d%C3%B9ng%20tr%E1%BA%A3i%20nghi%E1%BB%87m%20%C4%91%E1%BB%83%20t%E1%BA%A1o%20ra%20tri%20th%E1%BB%A9c%20h%E1%BA%ADu%20nghi%E1%BB%87m.md)
 
 Thời Kepler, Newton không ai quan niệm được tại sao công thức toán học lại giải thích được. Einstein còn thậm chí không có thực nghiệm mà chỉ nghĩ ra trong đầu
 

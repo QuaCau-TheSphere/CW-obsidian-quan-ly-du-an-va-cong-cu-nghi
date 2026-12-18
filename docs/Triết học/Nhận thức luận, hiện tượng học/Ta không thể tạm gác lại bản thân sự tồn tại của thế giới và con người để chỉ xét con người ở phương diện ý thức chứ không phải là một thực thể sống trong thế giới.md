@@ -1,9 +1,10 @@
 ---
 created: 2026-12-08T19:46
-updated: 2026-12-08T20:09
+updated: 2026-12-12T16:01
 share: true
 ---
 Khái niệm:: [Heidegger](../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/Heidegger.md), [Dasein](../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/Dasein.md)
 [Dasein là thứ không thể treo ngoặc được](./Dasein/Dasein%20l%C3%A0%20th%E1%BB%A9%20kh%C3%B4ng%20th%E1%BB%83%20treo%20ngo%E1%BA%B7c%20%C4%91%C6%B0%E1%BB%A3c.md)
 [Có thể quan niệm nước không ở trong cái ly, nhưng không thể quan niệm con người không ở trong thế giới. Thế giới đó là mạng lưới các ý nghĩa, mạng lưới của sự gắn kết và mối bận tâm](./Dasein/C%C3%B3%20th%E1%BB%83%20quan%20ni%E1%BB%87m%20n%C6%B0%E1%BB%9Bc%20kh%C3%B4ng%20%E1%BB%9F%20trong%20c%C3%A1i%20ly,%20nh%C6%B0ng%20kh%C3%B4ng%20th%E1%BB%83%20quan%20ni%E1%BB%87m%20con%20ng%C6%B0%E1%BB%9Di%20kh%C3%B4ng%20%E1%BB%9F%20trong%20th%E1%BA%BF%20gi%E1%BB%9Bi.%20Th%E1%BA%BF%20gi%E1%BB%9Bi%20%C4%91%C3%B3%20l%C3%A0%20m%E1%BA%A1ng%20l%C6%B0%E1%BB%9Bi%20c%C3%A1c%20%C3%BD%20ngh%C4%A9a,%20m%E1%BA%A1ng%20l%C6%B0%E1%BB%9Bi%20c%E1%BB%A7a%20s%E1%BB%B1%20g%E1%BA%AFn%20k%E1%BA%BFt%20v%C3%A0%20m%E1%BB%91i%20b%E1%BA%ADn%20t%C3%A2m.md)
 Nguồn:: [Bùi Văn Nam Sơn](../../%CE%9E%20Meta/Ngu%E1%BB%93n/B%C3%B9i%20V%C4%83n%20Nam%20S%C6%A1n.md)
+[Tâm trí luôn đặt mình trong một bối cảnh cụ thể, chủ động tận dụng và khai thác các cấu trúc vật lý cũng như xã hội xung quanh nhằm giảm tải áp lực nhận thức](../../Ngh%C4%A9%20v%E1%BB%81%20vi%E1%BB%87c%20ngh%C4%A9/G%C3%A1nh%20n%E1%BA%B7ng%20nh%E1%BA%ADn%20th%E1%BB%A9c.%20Thi%E1%BA%BFt%20k%E1%BA%BF/T%C3%A2m%20tr%C3%AD%20lu%C3%B4n%20%C4%91%E1%BA%B7t%20m%C3%ACnh%20trong%20m%E1%BB%99t%20b%E1%BB%91i%20c%E1%BA%A3nh%20c%E1%BB%A5%20th%E1%BB%83,%20ch%E1%BB%A7%20%C4%91%E1%BB%99ng%20t%E1%BA%ADn%20d%E1%BB%A5ng%20v%C3%A0%20khai%20th%C3%A1c%20c%C3%A1c%20c%E1%BA%A5u%20tr%C3%BAc%20v%E1%BA%ADt%20l%C3%BD%20c%C5%A9ng%20nh%C6%B0%20x%C3%A3%20h%E1%BB%99i%20xung%20quanh%20nh%E1%BA%B1m%20gi%E1%BA%A3m%20t%E1%BA%A3i%20%C3%A1p%20l%E1%BB%B1c%20nh%E1%BA%ADn%20th%E1%BB%A9c.md)

@@ -1,11 +1,15 @@
 ---
 share: true
 created: 2026-08-09T12:43
-updated: 2026-12-11T19:41
+updated: 2026-12-16T17:17
 ---
 Mình tên là Lý Minh Nhật, hiện đang sống ở phường Vĩnh Hội, TP.HCM. Mình muốn ứng cử tham gia vào ban điều hành ABG Alumni vì mình thấy rằng ABG Alumni hướng đến gắn kết và chia sẻ nguồn lực trong cộng đồng, và nó trùng với những gì mình đã và đang làm trong nhiều năm qua. Nếu được chấp nhận thì mình có thể làm chúng dưới danh nghĩa ABG Alumni, từ đó dễ tiếp cận được các nguồn lực của ABG Alumni hơn cũng như phục vụ cho ABG Alumni được tốt hơn.
 
+Tầm nhìn và chương trình hành động của mình Đây là các hoạt động được đề xuất trong bài [Các nhóm, cộng đồng, mạng lưới có thể làm gì để việc kết nối được tốt hơn?](https://nhucầu.quảcầu.cc/9%20Tài%20liệu/Các%20nhóm,%20cộng%20đồng,%20mạng%20lưới%20có%20thể%20làm%20gì%20để%20việc%20kết%20nối%20được%20tốt%20hơn?utm_source=Vault+C+Obsidian%2C+quản+lý+dự+án+và+công+cụ+nghĩ+(Dự+án)&utm_medium=Vault&utm_campaign=A1&utm_content=📐+Dự+án%2FKết+nối+nguồn+lực%2FỨng+cử+ban+điều+hành+ABG+Alumni.md&utm_term=). Chúng có được điều chỉnh để cá nhân hóa hơn với ABG Alumni.
+
 Để hiểu thêm về các nguồn lực, nhu cầu, công việc đang làm, cách làm việc, CV của mình, bạn có thể xem tại [Mục lục về Nhật](https://doi-thoai.fly.dev/7J.7S.1).
+
+[Title Unavailable \| Site Unreachable](https://www.abgalumni.vn/bau-cu/ung-cu)
 
 ## Điểm nhìn, sứ mạng, và tầm nhìn
 Ai cũng đều ở trong nhiều nhóm, cộng đồng, mạng lưới khác nhau. Đó có thể là nhóm gia đình, bạn bè, cộng đồng cùng sở thích, mạng lưới nghề nghiệp, v.v. Chính vì như vậy, nên các mối quan hệ mà một cá nhân đang có chính là một mạng lưới các mạng lưới ở dạng sơ khai. Các nhóm, cộng đồng, mạng lưới chính thức cũng là các mạng lưới các mạng lưới.
@@ -22,11 +26,9 @@ Như vậy, việc kết nối ở ABG Alumni không nên chỉ dừng ở việ
 Các hoạt động đề xuất dưới đây là nhằm để giải quyết được các vấn đề đó *cùng một lúc*. 
 
 ### Tổ chức các buổi cùng nhìn về các nhu cầu và nguồn lực của nhau
-Xung quanh mỗi cá nhân luôn có những nguồn lực tiềm tàng mà một ai đó sẽ cần. Nguồn lực đó có thể là vốn kinh tế, vốn văn hóa, vốn xã hội, v.v. Nếu có thể tạo điều kiện để mỗi người quan sát và ghi chú các nguồn lực xung quanh họ, dù cho họ có đang cần hay không, thì họ sẽ thấy bản thân mình thật ra rất giàu có. 
+Xung quanh mỗi cá nhân luôn có những nguồn lực tiềm tàng mà một ai đó sẽ cần. Nguồn lực đó có thể là vốn kinh tế, vốn văn hóa, vốn xã hội, v.v. Nếu có thể tạo điều kiện để mỗi người quan sát và ghi chú các nguồn lực xung quanh họ, dù cho họ có đang cần hay không, thì họ sẽ thấy bản thân mình thật ra rất giàu có. Khi đó, những mạng lưới mà họ tham gia vào cũng sẽ giàu có theo. ABG Alumni giàu có vẻ nguồn lực là bởi mỗi thành viên cảm thấy mình giàu có về nguồn lực.
 
-Khi một người giàu có thì những mạng lưới mà họ tham gia vào cũng sẽ giàu có theo. Nguồn lực trong ABG Alumni giàu có là bởi mỗi thành viên cảm thấy nguồn lực của mình giàu có.
-
-Đối với nhu cầu cũng tương tự. Việc liệt kê nhu cầu không chỉ là cho mỗi bản thân họ, mà còn là nhu cầu của những người xung quanh. Mỗi người sẽ nhìn ra được giá trị của mình khi thấy được cách để đáp ứng nhu cầu của mạng lưới mình tham gia.
+Đối với nhu cầu cũng tương tự. Việc liệt kê nhu cầu không chỉ là cho mỗi bản thân họ, mà còn là nhu cầu của những người xung quanh. Mỗi người sẽ nhìn ra được giá trị của mình khi thấy được cách để đáp ứng nhu cầu của mạng lưới mình tham gia. Về cơ bản, họ sẽ quan sát những dòng chảy nhu cầu và nguồn lực đang chảy qua mình và ở xung quanh mình. Việc hiểu về bản thân bắt nguồn từ những điều như vậy.
 
 Trên trang web của ABG Alumni, mục [Thành viên](https://www.abgalumni.vn/members) có thể xem là một hình thức để thành viên ghi chép nhu cầu và nguồn lực của bản thân, tuy nhiên chúng chưa tạo điều kiện để có các *cuộc thảo luận sâu ngay tại chỗ* về các thông tin đó. Việc có được các cuộc thảo luận sâu này là cần thiết để nhìn ra được những điều ta không biết là ta không biết. Chúng không chỉ cho người tham gia có thêm các từ khóa hoặc mối quan hệ để tiếp cận được các nguồn tài nguyên giúp giải quyết nhu cầu của họ, mà thậm chí còn có thể giúp họ vỡ ra thêm những nhu cầu và tài nguyên mà họ không nghĩ ra là mình đang có. Kể cả khi không có ai có nguồn lực để hỗ trợ, thì việc có được buổi thảo luận cũng giúp người muốn giúp lưu ý hơn, khi họ có nguồn lực thì sẽ đưa thông tin sau.
 
@@ -82,4 +84,6 @@ Về cách làm việc:
 - [Áp lực giết chết sự sáng tạo](../../Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n,%20ph%C3%A1t%20tri%E1%BB%83n%20s%E1%BA%A3n%20ph%E1%BA%A9m,%20x%C3%A2y%20d%E1%BB%B1ng%20t%E1%BB%95%20ch%E1%BB%A9c/C%C3%B4ng%20vi%E1%BB%87c/%C3%81p%20l%E1%BB%B1c%20gi%E1%BA%BFt%20ch%E1%BA%BFt%20s%E1%BB%B1%20s%C3%A1ng%20t%E1%BA%A1o.md)
 - [Định luật Hofstadter: Mọi thứ sẽ luôn tốn thời gian hơn bạn nghĩ, kể cả khi bạn đã tính đến định luật Hofstadter](../../Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n,%20ph%C3%A1t%20tri%E1%BB%83n%20s%E1%BA%A3n%20ph%E1%BA%A9m,%20x%C3%A2y%20d%E1%BB%B1ng%20t%E1%BB%95%20ch%E1%BB%A9c/C%C3%B4ng%20vi%E1%BB%87c/Th%E1%BB%9Di%20gian%20l%C3%A0m%20vi%E1%BB%87c/M%E1%BB%8Di%20th%E1%BB%A9%20s%E1%BA%BD%20lu%C3%B4n%20t%E1%BB%91n%20th%E1%BB%9Di%20gian%20h%C6%A1n%20b%E1%BA%A1n%20ngh%C4%A9.md)
 - [Khi một người dành thời gian để làm một điều đúng ở hiện tại, họ là một người cầu toàn không có khả năng ưu tiên. Còn khi một người dành thời gian làm một điều đúng trong quá khứ, họ là nghệ nhân bậc thầy với tầm nhìn xa trông rộng](../../Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n,%20ph%C3%A1t%20tri%E1%BB%83n%20s%E1%BA%A3n%20ph%E1%BA%A9m,%20x%C3%A2y%20d%E1%BB%B1ng%20t%E1%BB%95%20ch%E1%BB%A9c/C%C3%B4ng%20vi%E1%BB%87c/S%E1%BA%AFp%20x%E1%BA%BFp%20%C4%91%E1%BB%99%20%C6%B0u%20ti%C3%AAn/Khi%20m%E1%BB%99t%20ng%C6%B0%E1%BB%9Di%20d%C3%A0nh%20th%E1%BB%9Di%20gian%20l%C3%A0m%20m%E1%BB%99t%20%C4%91i%E1%BB%81u%20%C4%91%C3%BAng%20trong%20qu%C3%A1%20kh%E1%BB%A9,%20h%E1%BB%8D%20l%C3%A0%20ngh%E1%BB%87%20nh%C3%A2n%20b%E1%BA%ADc%20th%E1%BA%A7y%20v%E1%BB%9Bi%20t%E1%BA%A7m%20nh%C3%ACn%20xa%20tr%C3%B4ng%20r%E1%BB%99ng.md)
+
+
 

@@ -1,15 +1,13 @@
 ---
 share: true
 created: 2026-08-09T12:43
-updated: 2026-12-16T17:17
+updated: 2026-12-18T23:08
 ---
 Mình tên là Lý Minh Nhật, hiện đang sống ở phường Vĩnh Hội, TP.HCM. Mình muốn ứng cử tham gia vào ban điều hành ABG Alumni vì mình thấy rằng ABG Alumni hướng đến gắn kết và chia sẻ nguồn lực trong cộng đồng, và nó trùng với những gì mình đã và đang làm trong nhiều năm qua. Nếu được chấp nhận thì mình có thể làm chúng dưới danh nghĩa ABG Alumni, từ đó dễ tiếp cận được các nguồn lực của ABG Alumni hơn cũng như phục vụ cho ABG Alumni được tốt hơn.
 
-Tầm nhìn và chương trình hành động của mình Đây là các hoạt động được đề xuất trong bài [Các nhóm, cộng đồng, mạng lưới có thể làm gì để việc kết nối được tốt hơn?](https://nhucầu.quảcầu.cc/9%20Tài%20liệu/Các%20nhóm,%20cộng%20đồng,%20mạng%20lưới%20có%20thể%20làm%20gì%20để%20việc%20kết%20nối%20được%20tốt%20hơn?utm_source=Vault+C+Obsidian%2C+quản+lý+dự+án+và+công+cụ+nghĩ+(Dự+án)&utm_medium=Vault&utm_campaign=A1&utm_content=📐+Dự+án%2FKết+nối+nguồn+lực%2FỨng+cử+ban+điều+hành+ABG+Alumni.md&utm_term=). Chúng có được điều chỉnh để cá nhân hóa hơn với ABG Alumni.
-
 Để hiểu thêm về các nguồn lực, nhu cầu, công việc đang làm, cách làm việc, CV của mình, bạn có thể xem tại [Mục lục về Nhật](https://doi-thoai.fly.dev/7J.7S.1).
 
-[Title Unavailable \| Site Unreachable](https://www.abgalumni.vn/bau-cu/ung-cu)
+Bấm vào [đây](https://www.abgalumni.vn/bau-cu/ung-cu) để bầu chọn cho người vào ban điều hành mới.
 
 ## Điểm nhìn, sứ mạng, và tầm nhìn
 Ai cũng đều ở trong nhiều nhóm, cộng đồng, mạng lưới khác nhau. Đó có thể là nhóm gia đình, bạn bè, cộng đồng cùng sở thích, mạng lưới nghề nghiệp, v.v. Chính vì như vậy, nên các mối quan hệ mà một cá nhân đang có chính là một mạng lưới các mạng lưới ở dạng sơ khai. Các nhóm, cộng đồng, mạng lưới chính thức cũng là các mạng lưới các mạng lưới.
@@ -44,6 +42,9 @@ Trên trang web của ABG Alumni, mục [Hoạt động](https://www.abgalumni.v
 
 Ý tưởng [Cổng thông tin Doanh nghiệp & Sản phẩm của thành viên ABG Alumni](https://www.abgalumni.vn/proposals/cong-thong-tin-doanh-nghiep-san-pham-cua-thanh-vien-abg-alumni) cũng gần giống như vậy. Tuy nhiên mình thấy khả năng doanh nghiệp kiếm được khách ở đây không cao, nên họ sẽ ưu tiên lên những nơi khác để đăng bài. Nếu có đăng thì cũng chỉ đăng một lần chứ không chăm chút, cập nhật sản phẩm. Kết quả là cổng thông tin sẽ chết yểu với những thông tin lỗi thời. Nên có lẽ cách phát triển nó bền vững nhất là giúp người đăng không phải mất công mà vẫn đăng được. Tức là nó phải hỗ trợ họ tự động hóa việc đăng bài và thu thập dữ liệu. Chẳng hạn như tự động lấy thông tin từ trang web, mạng xã hội của doanh nghiệp. Còn nếu không thì nó sẽ lại trở thành một silo thông tin như vô số các silo thông tin khác. Việc mình không đăng bài này trên Google Docs cũng là vì lý do đó.
 
+Hình ảnh một mạng lưới kết nối với nhau:
+![Mạng lưới demo.png](../../attachments/M%E1%BA%A1ng%20l%C6%B0%E1%BB%9Bi%20demo.png)
+
 ### Lập một quỹ chung cho nhau
 Các dự án cá nhân luôn có nguy cơ bị gác lại để ưu tiên việc mưu sinh. Để hỗ trợ các thành viên tiếp cận nguồn vốn, xây dựng thói quen tiết kiệm và tăng cường khả năng tự chủ tài chính được tốt hơn, ABG Alumni có thể lập một quỹ tín dụng vi mô. Có thể tham khảo mô hình từ [Quỹ Đồng Hành](https://docs.google.com/document/u/0/d/1A5eW3CkKm55YSxaODh50mr_DDLG0ssM9DTOt3emef5I).
 
@@ -73,7 +74,7 @@ Về việc kết nối:
 - Hướng tới nền kinh tế quà tặng
 
 Về dữ liệu và hệ thống thông tin:
-- [Dữ liệu thuộc về người dùng](../../C%C3%B4ng%20ngh%E1%BB%87%20th%C3%B4ng%20tin/T%E1%BB%B1%20tr%E1%BB%8B%20d%E1%BB%AF%20li%E1%BB%87u,%20local-first,%20ph%E1%BA%A7n%20m%E1%BB%81m%20d%E1%BA%BBo/B%E1%BA%A1n%20c%C3%B3%20quy%E1%BB%81n%20ch%E1%BB%89nh%20s%E1%BB%ADa%20d%E1%BB%AF%20li%E1%BB%87u%20c%E1%BB%A7a%20m%C3%ACnh%20d%C6%B0%E1%BB%9Bi%20b%E1%BA%A5t%20k%E1%BB%B3%20h%C3%ACnh%20th%E1%BB%A9c%20n%C3%A0o.md). [Những người tự thấy mình ngu công nghệ đơn giản là vì đã lâu rồi họ không có được cảm giác mình được làm chủ dữ liệu của mình](../../C%C3%B4ng%20ngh%E1%BB%87%20th%C3%B4ng%20tin/T%E1%BB%B1%20tr%E1%BB%8B%20d%E1%BB%AF%20li%E1%BB%87u,%20local-first,%20ph%E1%BA%A7n%20m%E1%BB%81m%20d%E1%BA%BBo/Nh%E1%BB%AFng%20ng%C6%B0%E1%BB%9Di%20t%E1%BB%B1%20th%E1%BA%A5y%20m%C3%ACnh%20ngu%20c%C3%B4ng%20ngh%E1%BB%87%20%C4%91%C6%A1n%20gi%E1%BA%A3n%20l%C3%A0%20v%C3%AC%20%C4%91%C3%A3%20l%C3%A2u%20r%E1%BB%93i%20h%E1%BB%8D%20kh%C3%B4ng%20c%C3%B3%20%C4%91%C6%B0%E1%BB%A3c%20c%E1%BA%A3m%20gi%C3%A1c%20m%C3%ACnh%20%C4%91%C6%B0%E1%BB%A3c%20l%C3%A0m%20ch%E1%BB%A7%20d%E1%BB%AF%20li%E1%BB%87u%20c%E1%BB%A7a%20m%C3%ACnh.md). [Việc đổi mới sáng tạo bắt đầu bằng việc mỗi người có thể tự mình điều khiển được máy tính, chứ không phải có thêm một sản phẩm no code hay AI nữa](../../C%C3%B4ng%20ngh%E1%BB%87%20th%C3%B4ng%20tin/Vi%E1%BB%87c%20%C4%91%E1%BB%95i%20m%E1%BB%9Bi%20s%C3%A1ng%20t%E1%BA%A1o%20b%E1%BA%AFt%20%C4%91%E1%BA%A7u%20b%E1%BA%B1ng%20vi%E1%BB%87c%20m%E1%BB%97i%20ng%C6%B0%E1%BB%9Di%20c%C3%B3%20th%E1%BB%83%20t%E1%BB%B1%20m%C3%ACnh%20%C4%91i%E1%BB%81u%20khi%E1%BB%83n%20%C4%91%C6%B0%E1%BB%A3c%20m%C3%A1y%20t%C3%ADnh,%20ch%E1%BB%A9%20kh%C3%B4ng%20ph%E1%BA%A3i%20c%C3%B3%20th%C3%AAm%20m%E1%BB%99t%20s%E1%BA%A3n%20ph%E1%BA%A9m%20no%20code%20hay%20AI%20n%E1%BB%AFa.md)
+- [Dữ liệu thuộc về người dùng](../../D%E1%BB%AF%20li%E1%BB%87u/T%E1%BB%B1%20tr%E1%BB%8B%20d%E1%BB%AF%20li%E1%BB%87u,%20local-first,%20ph%E1%BA%A7n%20m%E1%BB%81m%20d%E1%BA%BBo/B%E1%BA%A1n%20c%C3%B3%20quy%E1%BB%81n%20ch%E1%BB%89nh%20s%E1%BB%ADa%20d%E1%BB%AF%20li%E1%BB%87u%20c%E1%BB%A7a%20m%C3%ACnh%20d%C6%B0%E1%BB%9Bi%20b%E1%BA%A5t%20k%E1%BB%B3%20h%C3%ACnh%20th%E1%BB%A9c%20n%C3%A0o.md). [Những người tự thấy mình ngu công nghệ đơn giản là vì đã lâu rồi họ không có được cảm giác mình được làm chủ dữ liệu của mình](../../D%E1%BB%AF%20li%E1%BB%87u/T%E1%BB%B1%20tr%E1%BB%8B%20d%E1%BB%AF%20li%E1%BB%87u,%20local-first,%20ph%E1%BA%A7n%20m%E1%BB%81m%20d%E1%BA%BBo/Nh%E1%BB%AFng%20ng%C6%B0%E1%BB%9Di%20t%E1%BB%B1%20th%E1%BA%A5y%20m%C3%ACnh%20ngu%20c%C3%B4ng%20ngh%E1%BB%87%20%C4%91%C6%A1n%20gi%E1%BA%A3n%20l%C3%A0%20v%C3%AC%20%C4%91%C3%A3%20l%C3%A2u%20r%E1%BB%93i%20h%E1%BB%8D%20kh%C3%B4ng%20c%C3%B3%20%C4%91%C6%B0%E1%BB%A3c%20c%E1%BA%A3m%20gi%C3%A1c%20m%C3%ACnh%20%C4%91%C6%B0%E1%BB%A3c%20l%C3%A0m%20ch%E1%BB%A7%20d%E1%BB%AF%20li%E1%BB%87u%20c%E1%BB%A7a%20m%C3%ACnh.md). [Việc đổi mới sáng tạo bắt đầu bằng việc mỗi người có thể tự mình điều khiển được máy tính, chứ không phải có thêm một sản phẩm no code hay AI nữa](../../C%C3%B4ng%20ngh%E1%BB%87%20th%C3%B4ng%20tin/Vi%E1%BB%87c%20%C4%91%E1%BB%95i%20m%E1%BB%9Bi%20s%C3%A1ng%20t%E1%BA%A1o%20b%E1%BA%AFt%20%C4%91%E1%BA%A7u%20b%E1%BA%B1ng%20vi%E1%BB%87c%20m%E1%BB%97i%20ng%C6%B0%E1%BB%9Di%20c%C3%B3%20th%E1%BB%83%20t%E1%BB%B1%20m%C3%ACnh%20%C4%91i%E1%BB%81u%20khi%E1%BB%83n%20%C4%91%C6%B0%E1%BB%A3c%20m%C3%A1y%20t%C3%ADnh,%20ch%E1%BB%A9%20kh%C3%B4ng%20ph%E1%BA%A3i%20c%C3%B3%20th%C3%AAm%20m%E1%BB%99t%20s%E1%BA%A3n%20ph%E1%BA%A9m%20no%20code%20hay%20AI%20n%E1%BB%AFa.md)
 - Rào cản để người dùng nhập và cập nhật dữ liệu phải thấp nhất có thể 
 - Rào cản để một người chưa biết gì có thể kế nhiệm công việc quản trị hệ thống thông tin và thay đổi nó phải thấp nhất có thể
 

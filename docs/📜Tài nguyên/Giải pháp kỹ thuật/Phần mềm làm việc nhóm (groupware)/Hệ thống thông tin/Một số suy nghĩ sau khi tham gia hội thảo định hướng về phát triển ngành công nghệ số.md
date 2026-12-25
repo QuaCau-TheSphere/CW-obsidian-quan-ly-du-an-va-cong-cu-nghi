@@ -1,6 +1,6 @@
 ---
 created: 2026-12-02T12:27
-updated: 2026-12-05T12:08
+updated: 2026-12-19T15:45
 share: true
 blog: draft
 ---
@@ -27,7 +27,7 @@ Một số ví dụ:
 	- [Định luật Goodhart: "Khi một phép đo trở thành mục tiêu, nó thường mất đi sự hiệu quả của nó"](../../../../Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n,%20ph%C3%A1t%20tri%E1%BB%83n%20s%E1%BA%A3n%20ph%E1%BA%A9m,%20x%C3%A2y%20d%E1%BB%B1ng%20t%E1%BB%95%20ch%E1%BB%A9c/Ph%C3%A1t%20tri%E1%BB%83n%20s%E1%BA%A3n%20ph%E1%BA%A9m/Ch%E1%BB%89%20s%E1%BB%91/Khi%20m%E1%BB%99t%20ph%C3%A9p%20%C4%91o%20tr%E1%BB%9F%20th%C3%A0nh%20m%E1%BB%A5c%20ti%C3%AAu,%20n%C3%B3%20th%C6%B0%E1%BB%9Dng%20m%E1%BA%A5t%20%C4%91i%20s%E1%BB%B1%20hi%E1%BB%87u%20qu%E1%BA%A3%20c%E1%BB%A7a%20n%C3%B3.md)
 Đó là nhu cầu của các lãnh đạo, hay là nhu cầu của SME? 
 
-[Tệp người dùng dữ liệu càng rộng thì càng cần phi bối cảnh hóa dữ liệu](../../../../C%C3%B4ng%20ngh%E1%BB%87%20th%C3%B4ng%20tin/Nh%C3%A2n%20h%E1%BB%8Dc/T%E1%BB%87p%20ng%C6%B0%E1%BB%9Di%20d%C3%B9ng%20d%E1%BB%AF%20li%E1%BB%87u%20c%C3%A0ng%20r%E1%BB%99ng%20th%C3%AC%20c%C3%A0ng%20c%E1%BA%A7n%20phi%20b%E1%BB%91i%20c%E1%BA%A3nh%20h%C3%B3a%20d%E1%BB%AF%20li%E1%BB%87u.md)
+[Tệp người dùng dữ liệu càng rộng thì càng cần phi bối cảnh hóa dữ liệu](../../../../D%E1%BB%AF%20li%E1%BB%87u/T%E1%BB%87p%20ng%C6%B0%E1%BB%9Di%20d%C3%B9ng%20d%E1%BB%AF%20li%E1%BB%87u%20c%C3%A0ng%20r%E1%BB%99ng%20th%C3%AC%20c%C3%A0ng%20c%E1%BA%A7n%20phi%20b%E1%BB%91i%20c%E1%BA%A3nh%20h%C3%B3a%20d%E1%BB%AF%20li%E1%BB%87u.md)
 [Sự khác nhau giữa công nghệ thông tin và chuyển đổi số](../../../../C%C3%B4ng%20ngh%E1%BB%87%20th%C3%B4ng%20tin/S%E1%BB%B1%20kh%C3%A1c%20nhau%20gi%E1%BB%AFa%20c%C3%B4ng%20ngh%E1%BB%87%20th%C3%B4ng%20tin%20v%C3%A0%20chuy%E1%BB%83n%20%C4%91%E1%BB%95i%20s%E1%BB%91.md)
 xây dựng các nhóm 
 
@@ -49,3 +49,7 @@ Bản thân quy trình nhận tham luận vẫn là sao chép từ Word. Vậy �
 [Phần 5 - Minh họa thực tế \| Chiến lược, kiến trúc, quản trị dữ liệu công](https://opendigitransform.gitbook.io/govdata/noi-dung-cac-chuyen-de/chuyen-de-8-kien-truc-mien-du-lieu-va-doi-moi-sang-tao/phan-5-minh-hoa-thuc-te)
 
 [📐 Dự án](../../../../%F0%9F%93%90%20D%E1%BB%B1%20%C3%A1n/index.md)
+
+[Nhiều ứng dụng công nghệ cảnh báo thiên tai, sao cấp xã vẫn lúng túng](https://tiasang.com.vn/nhieu-ung-dung-cong-nghe-canh-bao-thien-tai-sao-cap-xa-van-lung-tung-5153142.html)
+
+[DIỄN ĐÀN KINH DOANH 2026: Tháo gỡ điểm nghẽn, tạo nền tảng phát triển kinh tế số](https://diendandoanhnghiep.vn/dien-dan-kinh-doanh-2026-thao-go-diem-nghen-tao-nen-tang-phat-trien-kinh-te-so-10183319.html?gidzl=Xp6B3_PTlmE9AeCF-4Mt1eWhY0xlGk1Ma7dUMEaMub72Tzm9lqlc0vCbYbwvI-5SmdIA13T9MGqx_Lgt00)

@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-01-16T12:53
-updated: 2026-12-01T22:18
+updated: 2026-12-23T20:46
 blog: working
 aliases:
   - Người làm dữ liệu nói gì về các hạn chế của dữ liệu?
@@ -237,8 +237,8 @@ Do cuộc đời của họ gắn chặt với dữ liệu loại 1 nên góc nh
 [Có những cách để hạn chế những vấn đề này](../../%F0%9F%93%9CT%C3%A0i%20nguy%C3%AAn/Gi%E1%BA%A3i%20ph%C3%A1p%20k%E1%BB%B9%20thu%E1%BA%ADt/H%E1%BB%8Dc%20t%E1%BA%ADp/Kh%E1%BA%AFc%20ph%E1%BB%A5c%20h%E1%BA%A1n%20ch%E1%BA%BF%20c%E1%BB%A7a%20d%E1%BB%AF%20li%E1%BB%87u%20%C4%91%E1%BB%8Bnh%20l%C6%B0%E1%BB%A3ng.md), nhưng có lẽ nếu họ làm được thì đã làm luôn rồi. Nhớ rằng, vì các khái niệm có nhiều cách để định nghĩa và không có cách nào để quy đổi dữ liệu dùng cho định nghĩa này sang định nghĩa kia, nên có lẽ sẽ vĩnh viễn không thể loại trừ được những vấn đề này, dù có ý thức đến mức độ nào đi chăng nữa. (Có lẽ trừ vấn đề cuối, do nó thiên về việc xây dựng chính sách, ra quyết định hơn.)
 
 Một số ý hay khác trong bài:
-- [Institutional quantification is designed to support procedures that can be executed by fungible employees](../../C%C3%B4ng%20ngh%E1%BB%87%20th%C3%B4ng%20tin/Nh%C3%A2n%20h%E1%BB%8Dc/Institutional%20quantification%20is%20designed%20to%20support%20procedures%20that%20can%20be%20executed%20by%20fungible%20employees.md)
-- [Tệp người dùng dữ liệu càng rộng thì càng cần phi bối cảnh hóa dữ liệu](../../C%C3%B4ng%20ngh%E1%BB%87%20th%C3%B4ng%20tin/Nh%C3%A2n%20h%E1%BB%8Dc/T%E1%BB%87p%20ng%C6%B0%E1%BB%9Di%20d%C3%B9ng%20d%E1%BB%AF%20li%E1%BB%87u%20c%C3%A0ng%20r%E1%BB%99ng%20th%C3%AC%20c%C3%A0ng%20c%E1%BA%A7n%20phi%20b%E1%BB%91i%20c%E1%BA%A3nh%20h%C3%B3a%20d%E1%BB%AF%20li%E1%BB%87u.md)
+- [Institutional quantification is designed to support procedures that can be executed by fungible employees](../../D%E1%BB%AF%20li%E1%BB%87u/Institutional%20quantification%20is%20designed%20to%20support%20procedures%20that%20can%20be%20executed%20by%20fungible%20employees.md)
+- [Tệp người dùng dữ liệu càng rộng thì càng cần phi bối cảnh hóa dữ liệu](../../D%E1%BB%AF%20li%E1%BB%87u/T%E1%BB%87p%20ng%C6%B0%E1%BB%9Di%20d%C3%B9ng%20d%E1%BB%AF%20li%E1%BB%87u%20c%C3%A0ng%20r%E1%BB%99ng%20th%C3%AC%20c%C3%A0ng%20c%E1%BA%A7n%20phi%20b%E1%BB%91i%20c%E1%BA%A3nh%20h%C3%B3a%20d%E1%BB%AF%20li%E1%BB%87u.md)
 - [Các hệ thống phân loại quyết định trước cái gì được nhớ và cái gì được quên](../../Tri%E1%BA%BFt%20h%E1%BB%8Dc/H%E1%BB%AFu%20th%E1%BB%83%20h%E1%BB%8Dc,%20b%E1%BA%A3n%20th%E1%BB%83%20h%E1%BB%8Dc/Ph%C3%A2n%20lo%E1%BA%A1i/C%C3%A1c%20h%E1%BB%87%20th%E1%BB%91ng%20ph%C3%A2n%20lo%E1%BA%A1i%20quy%E1%BA%BFt%20%C4%91%E1%BB%8Bnh%20tr%C6%B0%E1%BB%9Bc%20c%C3%A1i%20g%C3%AC%20%C4%91%C6%B0%E1%BB%A3c%20nh%E1%BB%9B%20v%C3%A0%20c%C3%A1i%20g%C3%AC%20%C4%91%C6%B0%E1%BB%A3c%20qu%C3%AAn.md)
 - [All classification systems are the result of political and social processes, which involve decisions about what’s worth remembering and what we can afford to forget](../../Tri%E1%BA%BFt%20h%E1%BB%8Dc/H%E1%BB%AFu%20th%E1%BB%83%20h%E1%BB%8Dc,%20b%E1%BA%A3n%20th%E1%BB%83%20h%E1%BB%8Dc/Ph%C3%A2n%20lo%E1%BA%A1i/All%20classification%20systems%20are%20the%20result%20of%20political%20and%20social%20processes,%20which%20involve%20decisions%20about%20what%E2%80%99s%20worth%20remembering%20and%20what%20we%20can%20afford%20to%20forget.md)
 - [Một hệ thống phân loại càng được nhiều người sử dụng thì càng khó thay đổi](../../Tri%E1%BA%BFt%20h%E1%BB%8Dc/H%E1%BB%AFu%20th%E1%BB%83%20h%E1%BB%8Dc,%20b%E1%BA%A3n%20th%E1%BB%83%20h%E1%BB%8Dc/Ph%C3%A2n%20lo%E1%BA%A1i/M%E1%BB%99t%20h%E1%BB%87%20th%E1%BB%91ng%20ph%C3%A2n%20lo%E1%BA%A1i%20c%C3%A0ng%20%C4%91%C6%B0%E1%BB%A3c%20nhi%E1%BB%81u%20ng%C6%B0%E1%BB%9Di%20s%E1%BB%AD%20d%E1%BB%A5ng%20th%C3%AC%20c%C3%A0ng%20kh%C3%B3%20thay%20%C4%91%E1%BB%95i.md)
@@ -551,3 +551,12 @@ hiện tại thì thuật toán vẫn còn phục vụ tư bản, nên sự ph�
 
 Điều gì ở dữ liệu mà kể cả khi đã tính đến xác suất thống kê vẫn chưa đủ để tránh được các vấn đề của dữ liệu?
 Thứ gì mô hình dự đoán khác với quan sát thì thành x
+
+Chẳng lẽ người làm dữ liệu không biết tới những điều này sao? Hay nói cách khác, ai là người biết những điều này, và nếu các vấn đề của dữ liệu vẫn còn đó dù họ đã nhận thức ra được thì là vì sao?
+ISO nói gì về những điều này
+Các chỉ trích chỉ tập trung nói về điểm yếu khó mà tránh khỏi của phương pháp lấy mẫu, hơn là bản thân cách xử lý.  Và họ vượt qua điều này bằng việc kiểm tra chéo với các bộ dữ liệu khác. Nên có lẽ như vậy là tạm chấp nhận được, và niềm tin rằng dữ liệu sẽ cho ta biết sự thật chưa bị đánh bật khỏi tâm trí, miễn rằng còn kiểm tra chéo với nhau. Trong khi người tìm lỗi phải vận hành trên một giả định rằng nó vốn sẽ không thể cho ta biết sự thật.
+
+Nền tảng lý luận về ESG đã được xây dựng vững chắc qua các phương thức đo lường quốc tế (Liang et al., 2025), điển hình ở Sáng kiến Báo cáo Toàn cầu (GRI) và Hội đồng Tiêu chuẩn Kế toán Bền vững (SASB). 
+Khác biệt với CSR truyền thống khó lượng hóa, các chỉ số ESG được chuẩn hóa qua các hệ thống như GRI hay SASB để nhà đầu tư đưa ra quyết định dựa trên dữ liệu (Majekodunmi, 2025). Tại Việt Nam, xu hướng này đang phát triển qua các văn bản như Thông tư số 96/2020/TT-BTC (Bộ Tài chính, 2020), yêu cầu công bố thông tin phát triển bền vững. Tuy nhiên, việc thực thi ESG hiện nay tại thị trường nội địa vẫn mang nặng tính hình thức do thiếu các chuẩn mực kế toán và kiểm toán dành riêng cho dữ liệu phi tài chính (Ilori et al., 2023), tạo nên sự bất đối xứng thông tin nghiêm trọng giữa doanh nghiệp và thị trường.
+
+

@@ -1,6 +1,5 @@
 ---
 share: true
-updated: 2026-08-08T15:37
 ---
 # Mục tiêu phỏng vấn
 Hiểu được:

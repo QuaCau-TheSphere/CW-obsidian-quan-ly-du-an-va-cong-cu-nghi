@@ -1,7 +1,9 @@
 ---
 share: true
 created: 2023-05-26T14:51
-updated: 2026-09-08T13:12
+updated: 2026-12-27T00:04
+aliases:
+  - Dữ liệu thuộc về người dùng
 ---
 Khái niệm:: [Dữ liệu](../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/D%E1%BB%AF%20li%E1%BB%87u.md)
 ownership in the sense of user agency, autonomy, and control over data. You should be able to copy and modify data in any way, write down any thought, and no company should restrict what you are allowed to do.

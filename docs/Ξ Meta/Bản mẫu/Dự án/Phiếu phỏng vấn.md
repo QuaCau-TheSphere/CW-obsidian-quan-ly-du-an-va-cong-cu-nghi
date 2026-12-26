@@ -1,6 +1,5 @@
 ---
 share: true
-updated: 2026-08-08T15:37
 ---
 Tên:: 
 Câu nói đáng nhớ::

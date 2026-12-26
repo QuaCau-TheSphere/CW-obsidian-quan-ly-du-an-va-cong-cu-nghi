@@ -1,13 +1,13 @@
 ---
 share: true
 created: 2026-08-09T12:43
-updated: 2026-12-18T23:08
+updated: 2026-12-26T16:14
 ---
-Mình tên là Lý Minh Nhật, hiện đang sống ở phường Vĩnh Hội, TP.HCM. Mình muốn ứng cử tham gia vào ban điều hành ABG Alumni vì mình thấy rằng ABG Alumni hướng đến gắn kết và chia sẻ nguồn lực trong cộng đồng, và nó trùng với những gì mình đã và đang làm trong nhiều năm qua. Nếu được chấp nhận thì mình có thể làm chúng dưới danh nghĩa ABG Alumni, từ đó dễ tiếp cận được các nguồn lực của ABG Alumni hơn cũng như phục vụ cho ABG Alumni được tốt hơn.
+Mình tên là Lý Minh Nhật, hiện đang sống ở phường Vĩnh Hội, TP.HCM. Mình muốn ứng cử tham gia vào ban điều hành ABG Alumni vì mình thấy rằng ABG Alumni hướng đến gắn kết và chia sẻ nguồn lực trong cộng đồng, và nó trùng với những gì mình đã và đang làm trong nhiều năm qua. Nếu được chấp nhận thì mình có thể làm chúng dưới danh nghĩa ABG Alumni, từ đó dễ tiếp cận được các nguồn lực của ABG Alumni hơn cũng như phục vụ cho ABG Alumni được tốt hơn. Mình chỉ muốn được làm điều mình muốn làm; được trở thành chủ tịch hay không không quan trọng.
 
 Để hiểu thêm về các nguồn lực, nhu cầu, công việc đang làm, cách làm việc, CV của mình, bạn có thể xem tại [Mục lục về Nhật](https://doi-thoai.fly.dev/7J.7S.1).
 
-Bấm vào [đây](https://www.abgalumni.vn/bau-cu/ung-cu) để bầu chọn cho người vào ban điều hành mới.
+[Bầu chọn chủ tịch mới cho ABG Alumni](https://www.abgalumni.vn/bau-cu/ung-cu){ .md-button .md-button--primary }
 
 ## Điểm nhìn, sứ mạng, và tầm nhìn
 Ai cũng đều ở trong nhiều nhóm, cộng đồng, mạng lưới khác nhau. Đó có thể là nhóm gia đình, bạn bè, cộng đồng cùng sở thích, mạng lưới nghề nghiệp, v.v. Chính vì như vậy, nên các mối quan hệ mà một cá nhân đang có chính là một mạng lưới các mạng lưới ở dạng sơ khai. Các nhóm, cộng đồng, mạng lưới chính thức cũng là các mạng lưới các mạng lưới.
@@ -40,7 +40,7 @@ Trên trang web của ABG Alumni, mục [Hoạt động](https://www.abgalumni.v
 ### Hỗ trợ các cá nhân, tổ chức xây dựng hệ thống kết nối nguồn lực với các cá nhân, tổ chức khác và với các hệ thống của họ
 Để những người quản lý mạng lưới quản lý được nhu cầu và nguồn lực xung quanh mình hiệu quả hơn, hệ thống quản lý dữ liệu của từng thành viên phải giúp họ sử dụng và đóng góp dữ liệu vào các mạng lưới một cách dễ dàng. Nếu có thể làm việc đó tự động thì càng tốt.
 
-Ý tưởng [Cổng thông tin Doanh nghiệp & Sản phẩm của thành viên ABG Alumni](https://www.abgalumni.vn/proposals/cong-thong-tin-doanh-nghiep-san-pham-cua-thanh-vien-abg-alumni) cũng gần giống như vậy. Tuy nhiên mình thấy khả năng doanh nghiệp kiếm được khách ở đây không cao, nên họ sẽ ưu tiên lên những nơi khác để đăng bài. Nếu có đăng thì cũng chỉ đăng một lần chứ không chăm chút, cập nhật sản phẩm. Kết quả là cổng thông tin sẽ chết yểu với những thông tin lỗi thời. Nên có lẽ cách phát triển nó bền vững nhất là giúp người đăng không phải mất công mà vẫn đăng được. Tức là nó phải hỗ trợ họ tự động hóa việc đăng bài và thu thập dữ liệu. Chẳng hạn như tự động lấy thông tin từ trang web, mạng xã hội của doanh nghiệp. Còn nếu không thì nó sẽ lại trở thành một silo thông tin như vô số các silo thông tin khác. Việc mình không đăng bài này trên Google Docs cũng là vì lý do đó.
+Ý tưởng [Cổng thông tin Doanh nghiệp & Sản phẩm của thành viên ABG Alumni](https://www.abgalumni.vn/proposals/cong-thong-tin-doanh-nghiep-san-pham-cua-thanh-vien-abg-alumni) cũng gần giống như vậy. Tuy nhiên mình thấy khả năng doanh nghiệp kiếm được khách ở đây không cao, nên họ sẽ ưu tiên lên những nơi khác để đăng bài. Nếu có đăng ở đây thì cũng không chăm chút, cập nhật sản phẩm. Kết quả là cổng thông tin sẽ chết yểu với những thông tin lỗi thời. Nên có lẽ cách phát triển nó bền vững nhất là giúp người đăng không phải mất công mà vẫn đăng được. Tức là nó phải hỗ trợ họ tự động hóa việc đăng bài và thu thập dữ liệu. Chẳng hạn như tự động lấy thông tin từ trang web, mạng xã hội của doanh nghiệp. Còn nếu không thì nó sẽ lại trở thành một silo thông tin như vô số các silo thông tin khác. Việc mình không đăng bài này trên Google Docs cũng là vì lý do đó.
 
 Hình ảnh một mạng lưới kết nối với nhau:
 ![Mạng lưới demo.png](../../attachments/M%E1%BA%A1ng%20l%C6%B0%E1%BB%9Bi%20demo.png)

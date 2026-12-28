@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2025-05-26T19:55
-updated: 2026-11-19T16:07
+updated: 2026-12-28T15:32
 aliases:
   - protocol
 ---
@@ -13,4 +13,7 @@ Nếu không dùng nền tảng mà dùng giao thức, thì:
 - Có thể kết hợp với tiền mã hóa để tạo thêm động lực cải tiến mạng lưới
 - Nếu một công ty có động lực để hạ bệ sự thống trị của một nền tảng, sử dụng giao thức có thể là lựa chọn
 
+[Thời kỳ sơ khai của internet là của giao thức, không phải nền tảng](../Th%E1%BB%9Di%20k%E1%BB%B3%20s%C6%A1%20khai%20c%E1%BB%A7a%20internet%20l%C3%A0%20c%E1%BB%A7a%20giao%20th%E1%BB%A9c,%20kh%C3%B4ng%20ph%E1%BA%A3i%20n%E1%BB%81n%20t%E1%BA%A3ng.md)
+
 Nguồn:: [Protocols, Not Platforms: A Technological Approach to Free Speech \| Knight First Amendment Institute](https://knightcolumbia.org/content/protocols-not-platforms-a-technological-approach-to-free-speech)
+

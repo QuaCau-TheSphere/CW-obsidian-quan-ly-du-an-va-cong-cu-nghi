@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2025-05-26T19:55
-updated: 2026-11-19T15:44
+updated: 2026-12-28T18:53
 ---
 Khái niệm:: [Dữ liệu](../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/D%E1%BB%AF%20li%E1%BB%87u.md)
 Bạn tuy có thể không biết horseshit thì cũng là bullshit, nhưng bạn chắc đã biết bullshit là những thứ vớ vẩn, nhảm cứt. Trong lúc mình đang lướt Sketchplanations thì bắt gặp tranh vẽ mình hoạ [nguyên lý bất đối xứng cứt bò](https://sketchplanations.com/the-bs-asymmetry-principle) này:
@@ -31,14 +31,9 @@ Không nói về những thứ đoạn văn cứt bò, chỉ nói về cách tr�
 Nếu bạn là người có nhiều tiếp xúc trong nghiên cứu học thuật, mình đoán là khả năng cao bạn cũng đã biết đa số nội dung trong đây rồi, nên mình nghĩ nếu không coi thì bạn cũng không bỏ lỡ quá nhiều. Nhưng nếu bạn muốn một nơi giúp hệ thống hóa kiến thức thì chắc nơi này khá tốt.
 
 ## Những thứ học được. Những suy nghĩ
-Những thứ cứt bò trong khoa học. Áp dụng tiêu chuẩn khắt khe nhất, nên có những nỗ lực nhưng làm sai phương pháp cũng bị nói là cứt bò
+Do việc làm khoa học đòi hỏi phải sử dụng những tiêu chuẩn khắt khe nhất, nên có những nghiên cứu do làm sai phương pháp cũng bị nói là cứt bò. Mình cảm thấy như vậy là quá khắt khe. VD như [Minh hoạ vịt](../../%F0%9F%93%9CT%C3%A0i%20nguy%C3%AAn/L%C4%A9nh%20v%E1%BB%B1c/Thi%E1%BA%BFt%20k%E1%BA%BF%20th%C3%B4ng%20tin/Minh%20ho%E1%BA%A1%20v%E1%BB%8Bt.md)
 
-
-- Có những cái quá khắt khe. VD: vịt
-- 
-
-### Thế nào là cứt bò? 
-- Cố gắng thuyết phục nhưng không biết hoặc không quan tâm đến sự thật
+Mình chưa có ví dụ cụ thể về từ stupid, nhưng mình biết có hẳn một khóa học dạy cách nhận dạng sự bullshit trong ý tưởng của người khác đây: https://www.callingbullshit.org/. Mình nghĩ lập luận ủng hộ/phản đối việc dùng từ bullshit cũng tương tự như với stupid. Mấy triết gia hình như cũng chửi nhau suốt như vậy, và hình như họ cũng chấp nhận việc đó. Này là tóm tắt cái hiểu của mình trong bài 1 trong trang đó.
 
 Triết gia Harry Frankfurt đưa ra sự phân biệt giữa người nói dối (liar) và người nói điều nhảm cứt (bullshitter):
 - Người nói dối là người biết sự thật là gì, và muốn thuyết phục ta tin vào một thứ khác
@@ -72,7 +67,7 @@ In this course, we focus on bullshit as it often appears in the natural and soci
 Crackpot
 Không có Khoa học xã hội
 [The Bullshit Machines](https://thebullshitmachines.com/)
-[AI tạo sinh](../../C%C3%B4ng%20ngh%E1%BB%87%20th%C3%B4ng%20tin/Trung%20t%C3%A2m%20d%E1%BB%AF%20li%E1%BB%87u,%20AI/AI%20t%E1%BA%A1o%20sinh/index.md)
+[AI tạo sinh](../../D%E1%BB%AF%20li%E1%BB%87u/Trung%20t%C3%A2m%20d%E1%BB%AF%20li%E1%BB%87u,%20AI/AI%20t%E1%BA%A1o%20sinh/index.md)
 Hệ thống niềm tin
 Debunk không nổi
 

@@ -3,7 +3,7 @@ share: true
 created: 2026-12-26T22:31
 updated: 2026-12-28T16:00
 ---
-Khái niệm:: [Dữ liệu](../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/D%E1%BB%AF%20li%E1%BB%87u.md)
+Khái niệm:: [Dữ liệu](../../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/D%E1%BB%AF%20li%E1%BB%87u.md)
 
 Trong lý luận và thực tiễn pháp lý, mặc dù dữ liệu có thể được phân loại theo nhiều tiêu chí khác nhau như mức độ xử lý, tính độc quyền hay mục đích sử dụng, nghiên cứu này lựa chọn tập trung vào hai nhóm chính là dữ liệu cá nhân và dữ liệu phi cá nhân do đây là cách phân chia có ý nghĩa quyết định đối với việc xác định phạm vi điều chỉnh của pháp luật lẫn khả năng thương mại hóa (European Parliament and Council, 2018).
 

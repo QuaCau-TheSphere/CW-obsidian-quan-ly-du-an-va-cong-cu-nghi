@@ -3,7 +3,7 @@ created: 2026-12-25T20:42
 updated: 2026-12-25T20:42
 share: true
 ---
-Khái niệm:: [Dữ liệu](../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/D%E1%BB%AF%20li%E1%BB%87u.md)
+Khái niệm:: [Dữ liệu](../../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/D%E1%BB%AF%20li%E1%BB%87u.md)
 
 Trong việc xây dựng mô hình quản trị dữ liệu thực chất tập trung vào việc luật hóa cơ chế chứng cứ số cùng tính minh bạch của nhật ký hệ thống thường được gọi là Log files. Trong môi trường điện toán đám mây thì các tệp Log files không nên được coi là tài sản độc quyền của nhà cung cấp hạ tầng mà phải được xác lập là tài sản chung của giao dịch thương mại số. Việc định danh pháp lý này là cơ sở để xóa bỏ sự bất cân xứng thông tin tuyệt đối khi nhà cung cấp đồng thời đóng vai trò là bên bị khiếu nại và cũng là bên nắm giữ bằng chứng kỹ thuật duy nhất về sự cố. Do đó pháp luật cần quy định rõ nghĩa vụ bắt buộc của nhà cung cấp trong việc bàn giao đầy đủ Log files khi xảy ra sự cố gián đoạn dịch vụ hoặc lộ lọt thông tin theo yêu cầu của khách hàng hoặc cơ quan có thẩm quyền.
 

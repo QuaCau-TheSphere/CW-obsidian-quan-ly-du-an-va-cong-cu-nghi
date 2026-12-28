@@ -1,0 +1,9 @@
+---
+share: true
+created: 2026-12-28T16:05
+updated: 2026-12-28T16:05
+---
+Khái niệm:: [Dữ liệu](../../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/D%E1%BB%AF%20li%E1%BB%87u.md), [Luật pháp](../../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/Lu%E1%BA%ADt%20ph%C3%A1p.md)
+Thứ tư, DLCN được suy luận từ thuật toán làm phát sinh xung đột giữa yêu cầu minh bạch trong bảo vệ dữ liệu cá nhân và yêu cầu bảo vệ bí mật kinh doanh của doanh nghiệp. Một mặt, thuật toán, mô hình suy luận và các tham số vận hành là tài sản trí tuệ quan trọng, tạo nên lợi thế cạnh tranh của doanh nghiệp và được pháp luật bảo vệ dưới hình thức bí mật kinh doanh (Custers, 2018, tr. 113). Mặt khác, cá nhân chịu tác động từ các quyết định dựa trên dữ liệu suy luận cần được cung cấp thông tin nhất định về cơ sở hình thành các suy luận đó để có thể đánh giá tính hợp lý của quyết định, thực hiện quyền phản đối hoặc bảo vệ quyền lợi của mình (Wachter & Mittelstadt, 2019, tr. 545 - 548). Do đó, vấn đề đặt ra không phải là ưu tiên tuyệt đối một bên, mà là xác định mức độ giải trình phù hợp trên cơ sở tương ứng với rủi ro của hoạt động suy luận. Theo đó, đối với các suy luận có ảnh hưởng đáng kể đến quyền và lợi ích của cá nhân như tuyển dụng, tín dụng hoặc bảo hiểm, yêu cầu giải trình cần được đặt ở mức cao hơn. Ngược lại, đối với các suy luận có tác động hạn chế như cá nhân hóa quảng cáo hay gợi ý nội dung, doanh nghiệp có thể được bảo vệ bí mật kinh doanh ở phạm vi rộng hơn (Malgieri & Comandé, 2017, tr. 240 - 241).
+
+Trích từ:: Đinh Ngô Minh Châu, Nguyễn Khánh Hưng, Võ Thùy Vân, 2026, Dữ liệu cá nhân được suy luận từ thuật toán: khoảng trống đối với pháp luật về bảo vệ dữ liệu cá nhân và kiến nghị hoàn thiện, Kỷ yếu hội thảo khoa học quốc gia “Dịch vụ dữ liệu: từ kinh doanh có trách nhiệm đến các chuẩn mực pháp lý hiện đại”

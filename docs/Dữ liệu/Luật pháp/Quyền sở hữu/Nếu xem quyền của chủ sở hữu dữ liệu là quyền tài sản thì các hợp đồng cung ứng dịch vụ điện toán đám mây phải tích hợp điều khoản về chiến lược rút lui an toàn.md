@@ -3,7 +3,7 @@ share: true
 created: 2026-12-26T22:11
 updated: 2026-12-26T22:13
 ---
-Khái niệm:: [Dữ liệu](../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/D%E1%BB%AF%20li%E1%BB%87u.md), [Vật quyền](../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/V%E1%BA%ADt%20quy%E1%BB%81n.md)
+Khái niệm:: [Dữ liệu](../../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/D%E1%BB%AF%20li%E1%BB%87u.md), [Vật quyền](../../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/V%E1%BA%ADt%20quy%E1%BB%81n.md)
 Thực tiễn cho thấy, hành vi lạm dụng vị thế của các nhà cung cấp dịch vụ điện toán đám mây không chỉ phát sinh trong quá trình thực hiện hợp đồng mà còn biểu hiện rõ nét tại giai đoạn chấm dứt giao dịch. CSPs thường thiết lập các rào cản kỹ thuật và thương mại nhằm cản trở khách hàng trích xuất, di chuyển dữ liệu sang nhà cung cấp mới, đồng thời lồng ghép điều khoản miễn trừ trách nhiệm đối với các rủi ro thất thoát tài sản số trong quá trình dịch chuyển này. Dưới góc nhìn pháp lý, dữ liệu đã được định danh chính thức là một loại quyền tài sản vô hình. Do đó, nhằm triệt tiêu các khoảng trống lách luật, cơ quan tài phán cần áp dụng nguyên tắc liên thông pháp luật để xem xét hiệu lực khế ước. Theo đó, mọi thỏa thuận mẫu mang tính chất hạn chế quyền định đoạt, di chuyển dữ liệu của chủ sở hữu phải bị tuyên vô hiệu tuyệt đối, căn cứ vào quy phạm cấm hành vi gây trở ngại kỹ thuật, thương mại quy định tại pháp luật về công nghiệp công nghệ số.
 
 Để giải quyết triệt để rủi ro đặc thù này, việc hoàn thiện pháp luật đòi hỏi phải bổ sung quy định mang tính cưỡng bách: bắt buộc các hợp đồng cung ứng dịch vụ điện toán đám mây phải tích hợp điều khoản về chiến lược rút lui an toàn (Safe Exit Strategy). Quy định này đặt ra nghĩa vụ luật định buộc CSPs phải bảo đảm ba yêu cầu cốt lõi khi chấm dứt mối quan hệ hợp đồng:

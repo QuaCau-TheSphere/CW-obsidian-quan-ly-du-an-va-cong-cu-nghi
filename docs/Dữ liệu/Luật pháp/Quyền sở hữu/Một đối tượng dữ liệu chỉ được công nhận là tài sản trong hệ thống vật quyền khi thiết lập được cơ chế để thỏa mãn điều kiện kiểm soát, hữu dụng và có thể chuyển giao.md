@@ -3,7 +3,7 @@ share: true
 created: 2026-12-25T23:29
 updated: 2026-12-26T22:13
 ---
-Khái niệm:: [Dữ liệu](../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/D%E1%BB%AF%20li%E1%BB%87u.md), [Vật quyền](../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/V%E1%BA%ADt%20quy%E1%BB%81n.md)
+Khái niệm:: [Dữ liệu](../../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/D%E1%BB%AF%20li%E1%BB%87u.md), [Vật quyền](../../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/V%E1%BA%ADt%20quy%E1%BB%81n.md)
 Một đối tượng dữ liệu chỉ được công nhận là tài sản trong hệ thống vật  
 quyền (In rem) khi doanh nghiệp thiết lập được cơ chế kiểm soát quyền truy cập độc quyền, thỏa mãn đồng thời ba điều kiện: khả năng kiểm soát, tính hữu dụng và tính có thể chuyển giao.
 

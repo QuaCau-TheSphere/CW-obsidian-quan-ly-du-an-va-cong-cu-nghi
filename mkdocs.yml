@@ -57,7 +57,7 @@ markdown_extensions:
   - mdx_breakless_lists
   - def_list
   - admonition
-  # - pymdownx.details
+  - pymdownx.details
   - toc:
       permalink: true
   - pymdownx.magiclink

@@ -1,7 +1,7 @@
 site_name: Obsidian, quản lý dự án và công cụ nghĩ
 site_description: Hiểu biết sâu về các môi trường nơi sự suy nghĩ diễn ra, và cách ứng dụng chúng vào quản lý dự án
 site_url: https://obsidian.xn--qucu-hr5aza.cc
-repo_url: https://doi-thoai.deno.dev/jD.4E.1
+repo_url: https://github.com/QuaCau-TheSphere/CV-obsidian-quan-ly-du-an-va-cong-cu-nghi/
 repo_name: Tải bản đầy đủ chức năng
 
 theme:
@@ -57,6 +57,7 @@ markdown_extensions:
   - mdx_breakless_lists
   - def_list
   - admonition
+  - pymdownx.details
   - toc:
       permalink: true
   - pymdownx.magiclink
@@ -102,8 +103,8 @@ extra:
     property: G-XHX9Q6ZB3Q
   social:
     - icon: fontawesome/brands/facebook
-      link: https://doi-thoai.deno.dev/pagefbQC.4E.1
+      link: https://www.facebook.com/quacau.sphere/
     - icon: fontawesome/brands/discord
-      link: https://doi-thoai.deno.dev/discordQC.4E.1
+      link: https://discord.gg/29x6pWRP7A
     - icon: fontawesome/brands/github
-      link: https://doi-thoai.deno.dev/jD.4E.1
+      link: https://github.com/QuaCau-TheSphere/

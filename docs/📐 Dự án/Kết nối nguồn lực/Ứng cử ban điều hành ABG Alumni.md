@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-08-09T12:43
-updated: 2026-12-27T23:53
+updated: 2026-12-28T14:24
 ---
 Mình tên là Lý Minh Nhật, hiện đang sống ở phường Vĩnh Hội, TP.HCM. Mình muốn ứng cử tham gia vào ban điều hành ABG Alumni vì mình thấy rằng ABG Alumni hướng đến gắn kết và chia sẻ nguồn lực trong cộng đồng, và nó trùng với những gì mình đã và đang làm trong nhiều năm qua. Nếu được chấp nhận thì mình có thể làm chúng dưới danh nghĩa ABG Alumni, từ đó dễ tiếp cận được các nguồn lực của ABG Alumni hơn cũng như phục vụ cho ABG Alumni được tốt hơn. Mình chỉ muốn được làm điều mình muốn làm; được tham gia vào ban điều hành hay không không quan trọng, dù tất nhiên là sẽ hữu ích.
 
@@ -42,8 +42,8 @@ Hình ảnh một mạng lưới kết nối với nhau:
 ### Lập một quỹ chung cho nhau
 Các dự án cá nhân luôn có nguy cơ bị gác lại để ưu tiên việc mưu sinh. Để hỗ trợ các thành viên tiếp cận nguồn vốn, xây dựng thói quen tiết kiệm và tăng cường khả năng tự chủ tài chính được tốt hơn, ABG Alumni có thể lập một quỹ tín dụng vi mô. Có thể tham khảo mô hình từ [Quỹ Đồng Hành](https://docs.google.com/document/u/0/d/1A5eW3CkKm55YSxaODh50mr_DDLG0ssM9DTOt3emef5I).
 
-
 > [!info]- Các hạn chế hiện tại của các dự án trong ABG Alumni trong việc đáp ứng các hoạt động này
+>
 > ### Tổ chức các buổi cùng nhìn về các nhu cầu và nguồn lực của nhau
 > Trên trang web của ABG Alumni, mục [Thành viên](https://www.abgalumni.vn/members) có thể xem là một hình thức để thành viên ghi chép nhu cầu và nguồn lực của bản thân, tuy nhiên chúng chưa tạo điều kiện để có các *cuộc thảo luận sâu ngay tại chỗ* về các thông tin đó. Việc có được các cuộc thảo luận sâu này là cần thiết để nhìn ra được những điều ta không biết là ta không biết. Những cuộc thảo luận không chỉ cho những người tham gia có thêm các từ khóa hoặc mối quan hệ để tiếp cận được các nguồn tài nguyên giúp giải quyết nhu cầu của họ, mà thậm chí còn có thể giúp họ vỡ ra thêm những nhu cầu và tài nguyên mà họ không nghĩ ra là mình đang có. Kể cả khi không có ai có nguồn lực để hỗ trợ, thì việc có được buổi thảo luận cũng giúp người muốn giúp lưu ý hơn, khi họ có nguồn lực thì sẽ đưa thông tin sau.
 > 

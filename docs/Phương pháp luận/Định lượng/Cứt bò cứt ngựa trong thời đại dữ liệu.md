@@ -1,7 +1,6 @@
 ---
 share: true
 created: 2025-05-26T19:55
-updated: 2026-12-28T18:53
 ---
 Khái niệm:: [Dữ liệu](../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/D%E1%BB%AF%20li%E1%BB%87u.md)
 Bạn tuy có thể không biết horseshit thì cũng là bullshit, nhưng bạn chắc đã biết bullshit là những thứ vớ vẩn, nhảm cứt. Trong lúc mình đang lướt Sketchplanations thì bắt gặp tranh vẽ mình hoạ [nguyên lý bất đối xứng cứt bò](https://sketchplanations.com/the-bs-asymmetry-principle) này:
@@ -22,7 +21,7 @@ Nếu chỉ là cái tranh nhảm cứt đó thôi thì mình cũng chỉ phì c
 7. [Dữ liệu lớn cứt bò](https://www.callingbullshit.org/syllabus.html#Big)
 8. [Thiên kiến trong xuất bản](https://www.callingbullshit.org/syllabus.html#Publication): việc cả tác giả và tạp chí chỉ quan tâm đến những kết quả có p < 0.05 đã tạo 
 9. [Tạp chí săn mồi và các hành vi sai trái trong khoa học](https://www.callingbullshit.org/syllabus.html#Predatory)
-10. [Đạo đức khi bắt cứt bò](https://www.callingbullshit.org/syllabus.html#Ethics): có khi nào người nhảm cứt mới là mình chứ không phải người mình tính bắt không? Bắt cứt trên mạng xã hội khác qua tạp chí có bình duyệt thế nào?
+10. [Đạo đức trong việc đi bắt cứt bò](https://www.callingbullshit.org/syllabus.html#Ethics): có khi nào người nhảm cứt mới là mình chứ không phải người mình tính bắt không? Bắt cứt trên mạng xã hội khác qua tạp chí có bình duyệt thế nào?
 11. [Tin giả](https://www.callingbullshit.org/syllabus.html#Fake)
 12. [Xử lý cứt bò](https://www.callingbullshit.org/syllabus.html#Refute): nếu bạn muốn làm sạch môi trường, bạn phải biết đối tượng của mình là ai. Lẫn lộn phương pháp và đối tượng có thể chỉ khiến họ ăn thêm cứt mà thôi
 

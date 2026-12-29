@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2025-05-23T19:46
-updated: 2026-12-18T13:32
+updated: 2026-12-29T17:13
 title: "Từ việc phá vỡ silo thông tin và sử dụng hiệu quả các nguồn lực cộng đồng, đến hệ thống quản lý niềm tin và nền kinh tế không dùng tiền: vai trò của các phần mềm dẻo lưu dữ liệu tại máy người dùng và ở định dạng đơn giản"
 description: Chỉ khi nào nhu cầu của các bên liên quan hiện ra ngay trong kho dữ liệu của nhóm mà không cần phải hỏi họ hay thậm chí là nhập liệu, thì lúc đó chúng ta mới có thể bắt đầu nói về một hệ sinh thái mà những thành viên mới – vốn rất thiếu nhân lực – vẫn có thể hưởng lợi.
 aliases:
@@ -17,12 +17,12 @@ Small projects and organizations often struggle to collaborate effectively becau
 ## Problem: Collaboration Between Small Projects is Hindered by Work Overload
 Being a founder is notoriously challenging for maintaining work-life balance [@altmanHowSucceedStartup2018]. Founders face a barrage of tasks: research, strategy planning, recruiting, marketing, fundraising, community development, event organization, and networking, among others [@TableContentsCommunity]. While this essay broadly addresses the overwhelming workload, it slightly focuses on networking and collaboration.
 
-While there are many organizations with the mission of promoting ecosystems between projects (e.g. United Nations with the 17th goal of Sustainable Development Goals), my decade-long experience in non-profit networks reveals suboptimal effectiveness. New connections rarely translate into actionable outcomes. While differing interests play a role, the primary barrier is that participants are **too busy** to engage in deep, meaningful conversations. While it is romantic to imagine the human ecosystems behave like starling murmuration, the boids just instantly know what others do and what they should react. They don't spend that much energy on perception[@rizzmaster9999WhatYouMean2025] and depicting their behaviors. Their tasks are also very simple.
+While there are many organizations with the mission of promoting ecosystems between projects (e.g. United Nations with the 17th goal of Sustainable Development Goals), my decade-long experience in non-profit networks reveals suboptimal effectiveness. New connections rarely translate into actionable outcomes. While differing interests play a role, the primary barrier is that participants are **too busy** to engage in deep, meaningful conversations. While it is romantic to imagine the human ecosystems behave like starling murmuration, the boids (bird-like objects) just instantly know what others do and what they should react. They don't spend that much energy on perception[@rizzmaster9999WhatYouMean2025] and depicting their behaviors. Their tasks are also very simple.
 
 The tasks of a human, especially when they want to leave an impact to a system, aren't that simple. We have to take notes to help us storing and retrieving the information. Thus, note-taking systems are critical to a project’s success. They reflect what individuals believe, know, plan, do and have. If the cognitive cost to know these information reduces to a level where it no longer be a limiting factor to cooperate, then we can start talking about the *hoids*, the *human-oid objects*. Imagine a system where stakeholders’ needs are revealed during strategy planning without explicit inquiry—this is the foundation of an ecosystem that empowers under-resourced members.
 
-## Solution: Promoting Data Autonomy and Local-First, Dynamic Note-Taking Tools
-To foster an effective ecosystem, individuals should be able to **passively** contribute insights and needs to communal databases and knowledge bases. Their contributions are a byproduct of their focus on solving their own needs, or at least doing it once and then doing it automatically the next time. To attract users and gain benefit from the Metcalfe's law, the platform should help allow users to test their new ideas and hypotheses as they arise with low effort[@victorLadderAbstraction2011]. That is essentially providing them a cognitive scaffolding adapting to the their understanding [@matuschakCognitiveScaffolding] and helping them think unthinkable thoughts [@HowCanWe].
+## Proposed Solution: Promoting Data Autonomy and Local-First, Dynamic Note-Taking Tools
+To foster an effective ecosystem, individuals shouldn't need to spend energy on perception. That is, they should be able to **passively** contribute insights and needs to communal databases and knowledge bases. Their contributions should be byproducts of their focused activities (which is to fulfill their own needs), or at least doing it once and then doing it automatically the next time. To attract users and gain benefit from the Metcalfe's law, the ecosystem should help allow users to test their new ideas and hypotheses as they arise with low effort[@victorLadderAbstraction2011]. That is essentially providing them a cognitive scaffolding adapting to the their understanding [@matuschakCognitiveScaffolding] and helping them think unthinkable thoughts [@HowCanWe].
 
 This means that the note-taking system they use should have these capabilities:
 
@@ -34,7 +34,7 @@ This means that the note-taking system they use should have these capabilities:
     - Portraiting the interactions of the stakeholders, their goals and constrains as vectors/particles in vector fields/landscapes (dynamic analysis). This one is likely to have similar characteristics with Deleuze and Guattari' concepts of *territory* and *cartography*, and thus probably inviting interesting discussions with humanities scholars
 - Affordable price for personal or small organizations
 
-![Pasted image 20250306093520.png](Pasted%20image%2020250306093520.png)  
+![Mối quan tâm chung.jpeg](../attachments/M%E1%BB%91i%20quan%20t%C3%A2m%20chung.jpeg)
 _Fig. 1: Example of a network graph._
 
 ![Pasted image 20250315220749.png](Pasted%20image%2020250315220749.png)  

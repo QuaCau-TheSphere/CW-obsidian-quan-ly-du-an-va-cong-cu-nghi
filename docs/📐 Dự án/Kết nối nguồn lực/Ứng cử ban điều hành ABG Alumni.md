@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-08-09T12:43
-updated: 2026-12-28T17:26
+updated: 2026-12-29T17:00
 ---
 Mình tên là Lý Minh Nhật, hiện đang sống ở phường Vĩnh Hội, TP.HCM. Mình muốn ứng cử tham gia vào ban điều hành ABG Alumni vì mình thấy rằng ABG Alumni hướng đến gắn kết và chia sẻ nguồn lực trong cộng đồng, và nó trùng với những gì mình đã và đang làm trong nhiều năm qua. Nếu được chấp nhận thì mình có thể làm chúng dưới danh nghĩa ABG Alumni, từ đó dễ tiếp cận được các nguồn lực của ABG Alumni hơn cũng như phục vụ cho ABG Alumni được tốt hơn. Mình chỉ muốn được làm điều mình muốn làm; được tham gia vào ban điều hành hay không không quan trọng, dù tất nhiên là sẽ hữu ích.
 
@@ -42,7 +42,25 @@ Hình ảnh một mạng lưới kết nối với nhau:
 ### Lập một quỹ chung cho nhau
 Các dự án cá nhân luôn có nguy cơ bị gác lại để ưu tiên việc mưu sinh. Để hỗ trợ các thành viên tiếp cận nguồn vốn, xây dựng thói quen tiết kiệm và tăng cường khả năng tự chủ tài chính được tốt hơn, ABG Alumni có thể lập một quỹ tín dụng vi mô. Có thể tham khảo mô hình từ [Quỹ Đồng Hành](https://docs.google.com/document/u/0/d/1A5eW3CkKm55YSxaODh50mr_DDLG0ssM9DTOt3emef5I).
 
-> [!info]- Các hạn chế hiện tại của các dự án trong ABG Alumni trong việc đáp ứng các hoạt động này
+## Một số khung lý thuyết phân tích
+- Rhizome trong triết học
+- Hệ phức hợp, lý thuyết mạng lưới trong khoa học phức hợp
+- Xây dựng cộng đồng trong công tác xã hội
+- Kinh tế thay thế, kinh tế quà tặng, Valueflows trong kinh tế học
+
+Đây có thể trở thành đề tài nghiên cứu cho sinh viên. 
+
+## Các công việc cần làm
+Giai đoạn 1: Liệt kê các giả định, khai phá những điều mình không biết là mình không biết, lên kế hoạch cụ thể
+- Tìm nhân sự cùng làm, đặc biệt là ở mảng phỏng vấn, truyền thông, hậu cần
+- Cùng lên một kế hoạch phỏng vấn các bên liên quan (VD: các thành viên của viện ABG, các ban điều hành cũ, thành viên ABG Alumni, những người khác, v.v.) 
+- Phỏng vấn các bên liên quan
+- Lên kế hoạch cụ thể
+
+Giai đoạn 2: Làm các hoạt động cụ thể
+
+## FAQ
+> [!info]- Các hạn chế hiện tại của các dự án trong ABG Alumni trong việc đáp ứng các hoạt động mình đề xuất
 > ### Tổ chức các buổi cùng nhìn về các nhu cầu và nguồn lực của nhau
 > Trên trang web của ABG Alumni, mục [Thành viên](https://www.abgalumni.vn/members) có thể xem là một hình thức để thành viên ghi chép nhu cầu và nguồn lực của bản thân, tuy nhiên chúng chưa tạo điều kiện để có các *cuộc thảo luận sâu ngay tại chỗ* về các thông tin đó. Việc có được các cuộc thảo luận sâu này là cần thiết để nhìn ra được những điều ta không biết là ta không biết. Những cuộc thảo luận không chỉ cho những người tham gia có thêm các từ khóa hoặc mối quan hệ để tiếp cận được các nguồn tài nguyên giúp giải quyết nhu cầu của họ, mà thậm chí còn có thể giúp họ vỡ ra thêm những nhu cầu và tài nguyên mà họ không nghĩ ra là mình đang có. Kể cả khi không có ai có nguồn lực để hỗ trợ, thì việc có được buổi thảo luận cũng giúp người muốn giúp lưu ý hơn, khi họ có nguồn lực thì sẽ đưa thông tin sau.
 > 
@@ -54,45 +72,31 @@ Các dự án cá nhân luôn có nguy cơ bị gác lại để ưu tiên việ
 > ### Hỗ trợ các cá nhân, tổ chức xây dựng hệ thống kết nối nguồn lực với các cá nhân, tổ chức khác và với các hệ thống của họ
 > Ý tưởng [Cổng thông tin Doanh nghiệp & Sản phẩm của thành viên ABG Alumni](https://www.abgalumni.vn/proposals/cong-thong-tin-doanh-nghiep-san-pham-cua-thanh-vien-abg-alumni) cũng gần giống như vậy. Tuy nhiên mình thấy khả năng doanh nghiệp kiếm được khách ở đây không cao, nên họ sẽ ưu tiên lên những nơi khác để đăng bài. Nếu có đăng ở đây thì cũng không chăm chút, cập nhật sản phẩm. Kết quả là cổng thông tin sẽ chết yểu với những thông tin lỗi thời. Nên có lẽ cách phát triển nó bền vững nhất là giúp người đăng không phải mất công mà vẫn đăng được. Tức là nó phải hỗ trợ họ tự động hóa việc đăng bài và thu thập dữ liệu. Chẳng hạn như tự động lấy thông tin từ trang web, mạng xã hội của doanh nghiệp. Còn nếu không thì nó sẽ lại trở thành một silo thông tin như vô số các silo thông tin khác. Việc mình không đăng bài này trên Google Docs cũng là vì lý do đó.
 
-## Các công việc cần làm
-Giai đoạn 1: Liệt kê các giả định, khai phá những điều mình không biết là mình không biết, lên kế hoạch cụ thể
-- Tìm nhân sự cùng làm, đặc biệt là ở mảng phỏng vấn, truyền thông, hậu cần
-- Cùng lên một kế hoạch phỏng vấn các bên liên quan (VD: các thành viên của viện ABG, các ban điều hành cũ, thành viên ABG Alumni, những người khác, v.v.) 
-- Phỏng vấn các bên liên quan
-- Lên kế hoạch cụ thể
+> [!info]- Các quan điểm, triết lý, cách nhìn, cách tiếp cận của mình
+> Về việc kết nối:
+> - Nguồn lực hữu ích luôn ở quanh ta. Điều cần làm là làm cho chúng hiển lộ
+> - Nguồn lực của một người có sự góp mặt của nguồn lực của những người xung quanh họ
+> - Việc kết nối không chỉ là trong nội bộ với nhau mà còn là với các mạng lưới khác
+> - [Giá trị của việc kết nối nằm ở việc đưa tài nguyên tốt nhất cho người cần nó một cách nhanh nhất](../../%F0%9F%93%9CT%C3%A0i%20nguy%C3%AAn/Gi%E1%BA%A3i%20ph%C3%A1p%20k%E1%BB%B9%20thu%E1%BA%ADt/H%E1%BB%8Dc%20t%E1%BA%ADp/L%C3%A0m%20sao%20%C4%91%E1%BB%83%20m%E1%BB%99t%20ng%C6%B0%E1%BB%9Di%20c%C3%B3%20th%E1%BB%83%20t%C3%ACm%20%C4%91%E1%BA%BFn%20t%C3%A0i%20nguy%C3%AAn%20t%E1%BB%91t%20nh%E1%BA%A5t%20cho%20nhu%20c%E1%BA%A7u%20c%E1%BB%A7a%20m%C3%ACnh%20m%E1%BB%99t%20c%C3%A1ch%20nhanh%20nh%E1%BA%A5t.md)
+> - Hướng tới nền kinh tế quà tặng
+> 
+> Về dữ liệu và hệ thống thông tin:
+> - [Dữ liệu thuộc về người dùng](../../D%E1%BB%AF%20li%E1%BB%87u/T%E1%BB%B1%20tr%E1%BB%8B%20d%E1%BB%AF%20li%E1%BB%87u,%20local-first,%20ph%E1%BA%A7n%20m%E1%BB%81m%20d%E1%BA%BBo/B%E1%BA%A1n%20c%C3%B3%20quy%E1%BB%81n%20ch%E1%BB%89nh%20s%E1%BB%ADa%20d%E1%BB%AF%20li%E1%BB%87u%20c%E1%BB%A7a%20m%C3%ACnh%20d%C6%B0%E1%BB%9Bi%20b%E1%BA%A5t%20k%E1%BB%B3%20h%C3%ACnh%20th%E1%BB%A9c%20n%C3%A0o.md). [Những người tự thấy mình ngu công nghệ đơn giản là vì đã lâu rồi họ không có được cảm giác mình được làm chủ dữ liệu của mình](../../D%E1%BB%AF%20li%E1%BB%87u/T%E1%BB%B1%20tr%E1%BB%8B%20d%E1%BB%AF%20li%E1%BB%87u,%20local-first,%20ph%E1%BA%A7n%20m%E1%BB%81m%20d%E1%BA%BBo/Nh%E1%BB%AFng%20ng%C6%B0%E1%BB%9Di%20t%E1%BB%B1%20th%E1%BA%A5y%20m%C3%ACnh%20ngu%20c%C3%B4ng%20ngh%E1%BB%87%20%C4%91%C6%A1n%20gi%E1%BA%A3n%20l%C3%A0%20v%C3%AC%20%C4%91%C3%A3%20l%C3%A2u%20r%E1%BB%93i%20h%E1%BB%8D%20kh%C3%B4ng%20c%C3%B3%20%C4%91%C6%B0%E1%BB%A3c%20c%E1%BA%A3m%20gi%C3%A1c%20m%C3%ACnh%20%C4%91%C6%B0%E1%BB%A3c%20l%C3%A0m%20ch%E1%BB%A7%20d%E1%BB%AF%20li%E1%BB%87u%20c%E1%BB%A7a%20m%C3%ACnh.md). [Việc đổi mới sáng tạo bắt đầu bằng việc mỗi người có thể tự mình điều khiển được máy tính, chứ không phải có thêm một sản phẩm no code hay AI nữa](../../C%C3%B4ng%20ngh%E1%BB%87%20th%C3%B4ng%20tin/Vi%E1%BB%87c%20%C4%91%E1%BB%95i%20m%E1%BB%9Bi%20s%C3%A1ng%20t%E1%BA%A1o%20b%E1%BA%AFt%20%C4%91%E1%BA%A7u%20b%E1%BA%B1ng%20vi%E1%BB%87c%20m%E1%BB%97i%20ng%C6%B0%E1%BB%9Di%20c%C3%B3%20th%E1%BB%83%20t%E1%BB%B1%20m%C3%ACnh%20%C4%91i%E1%BB%81u%20khi%E1%BB%83n%20%C4%91%C6%B0%E1%BB%A3c%20m%C3%A1y%20t%C3%ADnh,%20ch%E1%BB%A9%20kh%C3%B4ng%20ph%E1%BA%A3i%20c%C3%B3%20th%C3%AAm%20m%E1%BB%99t%20s%E1%BA%A3n%20ph%E1%BA%A9m%20no%20code%20hay%20AI%20n%E1%BB%AFa.md). [Việc trung tâm hóa việc lưu trữ dữ liệu trên máy chủ sẽ lấy đi autonomy và agency của người dùng cuối](../../D%E1%BB%AF%20li%E1%BB%87u/T%E1%BB%B1%20tr%E1%BB%8B%20d%E1%BB%AF%20li%E1%BB%87u,%20local-first,%20ph%E1%BA%A7n%20m%E1%BB%81m%20d%E1%BA%BBo/Vi%E1%BB%87c%20trung%20t%C3%A2m%20h%C3%B3a%20vi%E1%BB%87c%20l%C6%B0u%20tr%E1%BB%AF%20d%E1%BB%AF%20li%E1%BB%87u%20tr%C3%AAn%20m%C3%A1y%20ch%E1%BB%A7%20s%E1%BA%BD%20l%E1%BA%A5y%20%C4%91i%20autonomy%20v%C3%A0%20agency%20c%E1%BB%A7a%20ng%C6%B0%E1%BB%9Di%20d%C3%B9ng%20cu%E1%BB%91i.md)
+> - Rào cản để người dùng nhập và cập nhật dữ liệu phải thấp nhất có thể 
+> - Rào cản để một người chưa biết gì có thể kế nhiệm công việc quản trị hệ thống thông tin và thay đổi nó phải thấp nhất có thể
+> - [Quyền được đọc là quyền được cào](../../D%E1%BB%AF%20li%E1%BB%87u/Lu%E1%BA%ADt%20ph%C3%A1p/Quy%E1%BB%81n%20ti%E1%BA%BFp%20c%E1%BA%ADn/Quy%E1%BB%81n%20%C4%91%C6%B0%E1%BB%A3c%20%C4%91%E1%BB%8Dc%20l%C3%A0%20quy%E1%BB%81n%20%C4%91%C6%B0%E1%BB%A3c%20c%C3%A0o.md)
+> - [Ưu tiên giao thức hơn nền tảng](../../C%C3%B4ng%20ngh%E1%BB%87%20th%C3%B4ng%20tin/Nh%C3%A2n%20h%E1%BB%8Dc/Internet/M%E1%BA%A1ng%20x%C3%A3%20h%E1%BB%99i/%C6%AFu%20ti%C3%AAn%20giao%20th%E1%BB%A9c%20h%C6%A1n%20n%E1%BB%81n%20t%E1%BA%A3ng.md)
+> 
+> Về cách làm việc:
+> - [Cần nghĩ về công việc như là một cách để kiểm định giả thiết, chứ không phải chỉ để hoàn thành](../../Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n,%20ph%C3%A1t%20tri%E1%BB%83n%20s%E1%BA%A3n%20ph%E1%BA%A9m,%20x%C3%A2y%20d%E1%BB%B1ng%20t%E1%BB%95%20ch%E1%BB%A9c/C%C3%B4ng%20vi%E1%BB%87c/C%E1%BA%A7n%20ngh%C4%A9%20v%E1%BB%81%20c%C3%B4ng%20vi%E1%BB%87c%20nh%C6%B0%20l%C3%A0%20m%E1%BB%99t%20c%C3%A1ch%20%C4%91%E1%BB%83%20ki%E1%BB%83m%20%C4%91%E1%BB%8Bnh%20gi%E1%BA%A3%20thi%E1%BA%BFt,%20ch%E1%BB%A9%20kh%C3%B4ng%20ph%E1%BA%A3i%20ch%E1%BB%89%20%C4%91%E1%BB%83%20ho%C3%A0n%20th%C3%A0nh.md)
+> - [Nên ưu tiên làm những việc có thể sẽ khiến ta phải viết lại kế hoạch](../../Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n,%20ph%C3%A1t%20tri%E1%BB%83n%20s%E1%BA%A3n%20ph%E1%BA%A9m,%20x%C3%A2y%20d%E1%BB%B1ng%20t%E1%BB%95%20ch%E1%BB%A9c/C%C3%B4ng%20vi%E1%BB%87c/S%E1%BA%AFp%20x%E1%BA%BFp%20%C4%91%E1%BB%99%20%C6%B0u%20ti%C3%AAn/L%C3%AAn%20k%E1%BA%BF%20ho%E1%BA%A1ch/N%C3%AAn%20%C6%B0u%20ti%C3%AAn%20l%C3%A0m%20nh%E1%BB%AFng%20vi%E1%BB%87c%20c%C3%B3%20th%E1%BB%83%20s%E1%BA%BD%20khi%E1%BA%BFn%20ta%20ph%E1%BA%A3i%20vi%E1%BA%BFt%20l%E1%BA%A1i%20k%E1%BA%BF%20ho%E1%BA%A1ch.md)
+> - [Muốn thấy điều không biết là mình không biết thì cần phải ở trạng thái khám phá](../../Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n,%20ph%C3%A1t%20tri%E1%BB%83n%20s%E1%BA%A3n%20ph%E1%BA%A9m,%20x%C3%A2y%20d%E1%BB%B1ng%20t%E1%BB%95%20ch%E1%BB%A9c/C%C3%B4ng%20vi%E1%BB%87c/S%E1%BA%AFp%20x%E1%BA%BFp%20%C4%91%E1%BB%99%20%C6%B0u%20ti%C3%AAn/Mu%E1%BB%91n%20th%E1%BA%A5y%20%C4%91i%E1%BB%81u%20kh%C3%B4ng%20bi%E1%BA%BFt%20l%C3%A0%20m%C3%ACnh%20kh%C3%B4ng%20bi%E1%BA%BFt%20th%C3%AC%20c%E1%BA%A7n%20ph%E1%BA%A3i%20%E1%BB%9F%20tr%E1%BA%A1ng%20th%C3%A1i%20kh%C3%A1m%20ph%C3%A1.md)
+> - [Áp lực giết chết sự sáng tạo](../../Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n,%20ph%C3%A1t%20tri%E1%BB%83n%20s%E1%BA%A3n%20ph%E1%BA%A9m,%20x%C3%A2y%20d%E1%BB%B1ng%20t%E1%BB%95%20ch%E1%BB%A9c/C%C3%B4ng%20vi%E1%BB%87c/%C3%81p%20l%E1%BB%B1c%20gi%E1%BA%BFt%20ch%E1%BA%BFt%20s%E1%BB%B1%20s%C3%A1ng%20t%E1%BA%A1o.md)
+> - [Định luật Hofstadter: Mọi thứ sẽ luôn tốn thời gian hơn bạn nghĩ, kể cả khi bạn đã tính đến định luật Hofstadter](../../Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n,%20ph%C3%A1t%20tri%E1%BB%83n%20s%E1%BA%A3n%20ph%E1%BA%A9m,%20x%C3%A2y%20d%E1%BB%B1ng%20t%E1%BB%95%20ch%E1%BB%A9c/C%C3%B4ng%20vi%E1%BB%87c/Th%E1%BB%9Di%20gian%20l%C3%A0m%20vi%E1%BB%87c/M%E1%BB%8Di%20th%E1%BB%A9%20s%E1%BA%BD%20lu%C3%B4n%20t%E1%BB%91n%20th%E1%BB%9Di%20gian%20h%C6%A1n%20b%E1%BA%A1n%20ngh%C4%A9.md)
+> - [Khi một người dành thời gian để làm một điều đúng ở hiện tại, họ là một người cầu toàn không có khả năng ưu tiên. Còn khi một người dành thời gian làm một điều đúng trong quá khứ, họ là nghệ nhân bậc thầy với tầm nhìn xa trông rộng](../../Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n,%20ph%C3%A1t%20tri%E1%BB%83n%20s%E1%BA%A3n%20ph%E1%BA%A9m,%20x%C3%A2y%20d%E1%BB%B1ng%20t%E1%BB%95%20ch%E1%BB%A9c/C%C3%B4ng%20vi%E1%BB%87c/S%E1%BA%AFp%20x%E1%BA%BFp%20%C4%91%E1%BB%99%20%C6%B0u%20ti%C3%AAn/Khi%20m%E1%BB%99t%20ng%C6%B0%E1%BB%9Di%20d%C3%A0nh%20th%E1%BB%9Di%20gian%20l%C3%A0m%20m%E1%BB%99t%20%C4%91i%E1%BB%81u%20%C4%91%C3%BAng%20trong%20qu%C3%A1%20kh%E1%BB%A9,%20h%E1%BB%8D%20l%C3%A0%20ngh%E1%BB%87%20nh%C3%A2n%20b%E1%BA%ADc%20th%E1%BA%A7y%20v%E1%BB%9Bi%20t%E1%BA%A7m%20nh%C3%ACn%20xa%20tr%C3%B4ng%20r%E1%BB%99ng.md)
 
-Giai đoạn 2: Làm các hoạt động cụ thể
+> [!info]- Mình sẽ lập nhóm thế nào?
 
-## Một số khung lý thuyết phân tích
-- Rhizome trong triết học
-- Hệ phức hợp, lý thuyết mạng lưới trong khoa học phức hợp
-- Xây dựng cộng đồng trong công tác xã hội
-- Kinh tế thay thế, kinh tế quà tặng, Valueflows trong kinh tế học
+> [!info]- Nếu có xung đột về quan điểm xảy ra thì mình sẽ xử lý thế nào? 
 
-Đây có thể trở thành đề tài nghiên cứu cho sinh viên.
-
-## Quan điểm, triết lý, cách nhìn, cách tiếp cận
-Về việc kết nối:
-- Nguồn lực hữu ích luôn ở quanh ta. Điều cần làm là làm cho chúng hiển lộ
-- Nguồn lực của một người có sự góp mặt của nguồn lực của những người xung quanh họ
-- Việc kết nối không chỉ là trong nội bộ với nhau mà còn là với các mạng lưới khác
-- [Giá trị của việc kết nối nằm ở việc đưa tài nguyên tốt nhất cho người cần nó một cách nhanh nhất](../../%F0%9F%93%9CT%C3%A0i%20nguy%C3%AAn/Gi%E1%BA%A3i%20ph%C3%A1p%20k%E1%BB%B9%20thu%E1%BA%ADt/H%E1%BB%8Dc%20t%E1%BA%ADp/L%C3%A0m%20sao%20%C4%91%E1%BB%83%20m%E1%BB%99t%20ng%C6%B0%E1%BB%9Di%20c%C3%B3%20th%E1%BB%83%20t%C3%ACm%20%C4%91%E1%BA%BFn%20t%C3%A0i%20nguy%C3%AAn%20t%E1%BB%91t%20nh%E1%BA%A5t%20cho%20nhu%20c%E1%BA%A7u%20c%E1%BB%A7a%20m%C3%ACnh%20m%E1%BB%99t%20c%C3%A1ch%20nhanh%20nh%E1%BA%A5t.md)
-- Hướng tới nền kinh tế quà tặng
-
-Về dữ liệu và hệ thống thông tin:
-- [Dữ liệu thuộc về người dùng](../../D%E1%BB%AF%20li%E1%BB%87u/T%E1%BB%B1%20tr%E1%BB%8B%20d%E1%BB%AF%20li%E1%BB%87u,%20local-first,%20ph%E1%BA%A7n%20m%E1%BB%81m%20d%E1%BA%BBo/B%E1%BA%A1n%20c%C3%B3%20quy%E1%BB%81n%20ch%E1%BB%89nh%20s%E1%BB%ADa%20d%E1%BB%AF%20li%E1%BB%87u%20c%E1%BB%A7a%20m%C3%ACnh%20d%C6%B0%E1%BB%9Bi%20b%E1%BA%A5t%20k%E1%BB%B3%20h%C3%ACnh%20th%E1%BB%A9c%20n%C3%A0o.md). [Những người tự thấy mình ngu công nghệ đơn giản là vì đã lâu rồi họ không có được cảm giác mình được làm chủ dữ liệu của mình](../../D%E1%BB%AF%20li%E1%BB%87u/T%E1%BB%B1%20tr%E1%BB%8B%20d%E1%BB%AF%20li%E1%BB%87u,%20local-first,%20ph%E1%BA%A7n%20m%E1%BB%81m%20d%E1%BA%BBo/Nh%E1%BB%AFng%20ng%C6%B0%E1%BB%9Di%20t%E1%BB%B1%20th%E1%BA%A5y%20m%C3%ACnh%20ngu%20c%C3%B4ng%20ngh%E1%BB%87%20%C4%91%C6%A1n%20gi%E1%BA%A3n%20l%C3%A0%20v%C3%AC%20%C4%91%C3%A3%20l%C3%A2u%20r%E1%BB%93i%20h%E1%BB%8D%20kh%C3%B4ng%20c%C3%B3%20%C4%91%C6%B0%E1%BB%A3c%20c%E1%BA%A3m%20gi%C3%A1c%20m%C3%ACnh%20%C4%91%C6%B0%E1%BB%A3c%20l%C3%A0m%20ch%E1%BB%A7%20d%E1%BB%AF%20li%E1%BB%87u%20c%E1%BB%A7a%20m%C3%ACnh.md). [Việc đổi mới sáng tạo bắt đầu bằng việc mỗi người có thể tự mình điều khiển được máy tính, chứ không phải có thêm một sản phẩm no code hay AI nữa](../../C%C3%B4ng%20ngh%E1%BB%87%20th%C3%B4ng%20tin/Vi%E1%BB%87c%20%C4%91%E1%BB%95i%20m%E1%BB%9Bi%20s%C3%A1ng%20t%E1%BA%A1o%20b%E1%BA%AFt%20%C4%91%E1%BA%A7u%20b%E1%BA%B1ng%20vi%E1%BB%87c%20m%E1%BB%97i%20ng%C6%B0%E1%BB%9Di%20c%C3%B3%20th%E1%BB%83%20t%E1%BB%B1%20m%C3%ACnh%20%C4%91i%E1%BB%81u%20khi%E1%BB%83n%20%C4%91%C6%B0%E1%BB%A3c%20m%C3%A1y%20t%C3%ADnh,%20ch%E1%BB%A9%20kh%C3%B4ng%20ph%E1%BA%A3i%20c%C3%B3%20th%C3%AAm%20m%E1%BB%99t%20s%E1%BA%A3n%20ph%E1%BA%A9m%20no%20code%20hay%20AI%20n%E1%BB%AFa.md). [Việc trung tâm hóa việc lưu trữ dữ liệu trên máy chủ sẽ lấy đi autonomy và agency của người dùng cuối](../../D%E1%BB%AF%20li%E1%BB%87u/T%E1%BB%B1%20tr%E1%BB%8B%20d%E1%BB%AF%20li%E1%BB%87u,%20local-first,%20ph%E1%BA%A7n%20m%E1%BB%81m%20d%E1%BA%BBo/Vi%E1%BB%87c%20trung%20t%C3%A2m%20h%C3%B3a%20vi%E1%BB%87c%20l%C6%B0u%20tr%E1%BB%AF%20d%E1%BB%AF%20li%E1%BB%87u%20tr%C3%AAn%20m%C3%A1y%20ch%E1%BB%A7%20s%E1%BA%BD%20l%E1%BA%A5y%20%C4%91i%20autonomy%20v%C3%A0%20agency%20c%E1%BB%A7a%20ng%C6%B0%E1%BB%9Di%20d%C3%B9ng%20cu%E1%BB%91i.md)
-- Rào cản để người dùng nhập và cập nhật dữ liệu phải thấp nhất có thể 
-- Rào cản để một người chưa biết gì có thể kế nhiệm công việc quản trị hệ thống thông tin và thay đổi nó phải thấp nhất có thể
-- [Quyền được đọc là quyền được cào](../../D%E1%BB%AF%20li%E1%BB%87u/Lu%E1%BA%ADt%20ph%C3%A1p/Quy%E1%BB%81n%20ti%E1%BA%BFp%20c%E1%BA%ADn/Quy%E1%BB%81n%20%C4%91%C6%B0%E1%BB%A3c%20%C4%91%E1%BB%8Dc%20l%C3%A0%20quy%E1%BB%81n%20%C4%91%C6%B0%E1%BB%A3c%20c%C3%A0o.md)
-- [Ưu tiên giao thức hơn nền tảng](../../C%C3%B4ng%20ngh%E1%BB%87%20th%C3%B4ng%20tin/Nh%C3%A2n%20h%E1%BB%8Dc/Internet/M%E1%BA%A1ng%20x%C3%A3%20h%E1%BB%99i/%C6%AFu%20ti%C3%AAn%20giao%20th%E1%BB%A9c%20h%C6%A1n%20n%E1%BB%81n%20t%E1%BA%A3ng.md)
-
-Về cách làm việc:
-- [Cần nghĩ về công việc như là một cách để kiểm định giả thiết, chứ không phải chỉ để hoàn thành](../../Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n,%20ph%C3%A1t%20tri%E1%BB%83n%20s%E1%BA%A3n%20ph%E1%BA%A9m,%20x%C3%A2y%20d%E1%BB%B1ng%20t%E1%BB%95%20ch%E1%BB%A9c/C%C3%B4ng%20vi%E1%BB%87c/C%E1%BA%A7n%20ngh%C4%A9%20v%E1%BB%81%20c%C3%B4ng%20vi%E1%BB%87c%20nh%C6%B0%20l%C3%A0%20m%E1%BB%99t%20c%C3%A1ch%20%C4%91%E1%BB%83%20ki%E1%BB%83m%20%C4%91%E1%BB%8Bnh%20gi%E1%BA%A3%20thi%E1%BA%BFt,%20ch%E1%BB%A9%20kh%C3%B4ng%20ph%E1%BA%A3i%20ch%E1%BB%89%20%C4%91%E1%BB%83%20ho%C3%A0n%20th%C3%A0nh.md)
-- [Nên ưu tiên làm những việc có thể sẽ khiến ta phải viết lại kế hoạch](../../Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n,%20ph%C3%A1t%20tri%E1%BB%83n%20s%E1%BA%A3n%20ph%E1%BA%A9m,%20x%C3%A2y%20d%E1%BB%B1ng%20t%E1%BB%95%20ch%E1%BB%A9c/C%C3%B4ng%20vi%E1%BB%87c/S%E1%BA%AFp%20x%E1%BA%BFp%20%C4%91%E1%BB%99%20%C6%B0u%20ti%C3%AAn/L%C3%AAn%20k%E1%BA%BF%20ho%E1%BA%A1ch/N%C3%AAn%20%C6%B0u%20ti%C3%AAn%20l%C3%A0m%20nh%E1%BB%AFng%20vi%E1%BB%87c%20c%C3%B3%20th%E1%BB%83%20s%E1%BA%BD%20khi%E1%BA%BFn%20ta%20ph%E1%BA%A3i%20vi%E1%BA%BFt%20l%E1%BA%A1i%20k%E1%BA%BF%20ho%E1%BA%A1ch.md)
-- [Muốn thấy điều không biết là mình không biết thì cần phải ở trạng thái khám phá](../../Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n,%20ph%C3%A1t%20tri%E1%BB%83n%20s%E1%BA%A3n%20ph%E1%BA%A9m,%20x%C3%A2y%20d%E1%BB%B1ng%20t%E1%BB%95%20ch%E1%BB%A9c/C%C3%B4ng%20vi%E1%BB%87c/S%E1%BA%AFp%20x%E1%BA%BFp%20%C4%91%E1%BB%99%20%C6%B0u%20ti%C3%AAn/Mu%E1%BB%91n%20th%E1%BA%A5y%20%C4%91i%E1%BB%81u%20kh%C3%B4ng%20bi%E1%BA%BFt%20l%C3%A0%20m%C3%ACnh%20kh%C3%B4ng%20bi%E1%BA%BFt%20th%C3%AC%20c%E1%BA%A7n%20ph%E1%BA%A3i%20%E1%BB%9F%20tr%E1%BA%A1ng%20th%C3%A1i%20kh%C3%A1m%20ph%C3%A1.md)
-- [Áp lực giết chết sự sáng tạo](../../Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n,%20ph%C3%A1t%20tri%E1%BB%83n%20s%E1%BA%A3n%20ph%E1%BA%A9m,%20x%C3%A2y%20d%E1%BB%B1ng%20t%E1%BB%95%20ch%E1%BB%A9c/C%C3%B4ng%20vi%E1%BB%87c/%C3%81p%20l%E1%BB%B1c%20gi%E1%BA%BFt%20ch%E1%BA%BFt%20s%E1%BB%B1%20s%C3%A1ng%20t%E1%BA%A1o.md)
-- [Định luật Hofstadter: Mọi thứ sẽ luôn tốn thời gian hơn bạn nghĩ, kể cả khi bạn đã tính đến định luật Hofstadter](../../Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n,%20ph%C3%A1t%20tri%E1%BB%83n%20s%E1%BA%A3n%20ph%E1%BA%A9m,%20x%C3%A2y%20d%E1%BB%B1ng%20t%E1%BB%95%20ch%E1%BB%A9c/C%C3%B4ng%20vi%E1%BB%87c/Th%E1%BB%9Di%20gian%20l%C3%A0m%20vi%E1%BB%87c/M%E1%BB%8Di%20th%E1%BB%A9%20s%E1%BA%BD%20lu%C3%B4n%20t%E1%BB%91n%20th%E1%BB%9Di%20gian%20h%C6%A1n%20b%E1%BA%A1n%20ngh%C4%A9.md)
-- [Khi một người dành thời gian để làm một điều đúng ở hiện tại, họ là một người cầu toàn không có khả năng ưu tiên. Còn khi một người dành thời gian làm một điều đúng trong quá khứ, họ là nghệ nhân bậc thầy với tầm nhìn xa trông rộng](../../Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n,%20ph%C3%A1t%20tri%E1%BB%83n%20s%E1%BA%A3n%20ph%E1%BA%A9m,%20x%C3%A2y%20d%E1%BB%B1ng%20t%E1%BB%95%20ch%E1%BB%A9c/C%C3%B4ng%20vi%E1%BB%87c/S%E1%BA%AFp%20x%E1%BA%BFp%20%C4%91%E1%BB%99%20%C6%B0u%20ti%C3%AAn/Khi%20m%E1%BB%99t%20ng%C6%B0%E1%BB%9Di%20d%C3%A0nh%20th%E1%BB%9Di%20gian%20l%C3%A0m%20m%E1%BB%99t%20%C4%91i%E1%BB%81u%20%C4%91%C3%BAng%20trong%20qu%C3%A1%20kh%E1%BB%A9,%20h%E1%BB%8D%20l%C3%A0%20ngh%E1%BB%87%20nh%C3%A2n%20b%E1%BA%ADc%20th%E1%BA%A7y%20v%E1%BB%9Bi%20t%E1%BA%A7m%20nh%C3%ACn%20xa%20tr%C3%B4ng%20r%E1%BB%99ng.md)
-
-
-
+> [!info]- Việc mình được làm chủ tịch sẽ hữu ích gì cho cá nhân mình nói riêng, và mạng lưới các mối quan hệ xung quanh mình nói chung?

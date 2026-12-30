@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-12-30T14:38
-updated: 2026-12-30T17:14
+updated: 2026-12-30T21:20
 ---
 # From breaking down information silos and utilizing community resources efficiently, to belief manager and gift economy: the role of malleable note-taking software
 ## Summary
@@ -12,27 +12,22 @@ Being a founder is notoriously challenging for maintaining work-life balance [@a
 
 While it is romantic to imagine human ecosystem as startling murmuration, swarm intelligence works by each agent or boid just instantly know what others do and what they should react. They only have simple missions (i.e. arrive to the destination) and strategies (i.e. flying), and thus, they need not spend much energy on environment perception[@rizzmaster9999WhatYouMean2025] and intention announcement. While humans are not simple agents, having a mechanism for individuals to exchange beliefs, knowledge, needs, plans, activities and resources definitely accelerates collaborative intelligence.
 
-## Proposed Solution: Malleable, Scaffolding Note-Taking Tools
-To foster an effective ecosystem, individuals should only need to pay small amount of attention to share their beliefs, knowledge, needs, plans, activities and resources and receive those information from others. There are researches to achieve this with software agent:
+## Proposed Solution: Malleable, Scaffolding and Collaborative Medium for Thoughts
+To foster an effective ecosystem, individuals should only need to pay small amount of attention to share their beliefs, knowledge, needs, plans, activities and resources and receive those information from others. I think building website, scraping internet, creating chat bot and bulk email marketing are popular strategies that small or one-person projects. There are also many initiatives on mapping resources. For brevity I'll explain how those strategies fall short in another essay. In this on I'll focus on the idea using software agents:
 
 ![An ecosystem of multiple nodes.png](../attachments/An%20ecosystem%20of%20multiple%20nodes.png)
 _Fig. 1: Example of dynamic stakeholder analysis [@ismailPersonalIntelligenceCollective2011]._
 
-An ideal note-taking system (or knowledge manager, ERP, information system) for this purpose should have these capabilities:
+I propose that a note-taking system (or knowledge manager, ERP, information system) having these capabilities would solve the problem aforementioned: 
 
-- Construct, modify and share data structures of their project with low cognitive cost
-- Fetch relevant information for their needs . E.g.: 
-    - Query and display insights, needs, and other data from communal databases and knowledge bases during strategy planning without losing user's train of thought on the current task
-- Construct a playground to explore information or enhance understanding instead of just one-way conveying texts[@victorExplorableExplanations] with low cognitive cost. E.g.: 
-    - Visualizing the relationships of the stakeholders and the resources as network graph (statistic analysis) (see Fig. 1)
-    - Visualizing the stakeholders' values, goals, or products as vector fields, and themselves as vectors/particles (dynamic analysis). This one is likely to have similar characteristics with Deleuze and Guattari' concepts of *territory* and *cartography*, and thus probably inviting interesting discussions with humanities scholars
-- Allow users to test their new ideas and hypotheses as they arise with low effort[@victorLadderAbstraction2011]. That is essentially providing them a cognitive scaffolding adapting to the their understanding [@matuschakCognitiveScaffolding] and helping them think unthinkable thoughts [@HowCanWe].
-- Affordable price for personal or small organizations
+- Share user's data to anyone who subscribe to them and has their permission to read, and fetch data from anyone who allow the user to read. The data can be beliefs, knowledge, needs, plans, activities or resources
+- Provide users cognitive scaffolding adapting to the their understanding [@matuschakCognitiveScaffolding] and helping them think unthinkable thoughts [@HowCanWe] by construct a playground to explore rather than one-way conveying texts, so they can test their new ideas and hypotheses as they arise [@victorExplorableExplanations]. For example, the software can create interactively network graphs of characteristics of the stakeholders (statistic analysis) (see Fig. 2), or vector fields/landscapes of values, goals, or products, in which the stakeholders are vectors/particles (dynamic analysis). Deleuze and Guattari may call the former as *rhizome*, and the latter as *territory* and *cartography*
+- Have affordable price for personal or small organizations
 
 ![Mối quan tâm (đã sửa).webp](../attachments/M%E1%BB%91i%20quan%20t%C3%A2m%20(%C4%91%C3%A3%20s%E1%BB%ADa).webp)
-_Fig. 1: Example of a social network graph. Source: unknown_
+_Fig. 2: Example of a social network graph. Source: unknown_
 
-All of this can be achieved if the author of the software embraces the data autonomy of their users.[@LocalfirstSoftwareYou2019] It should allow the users to use any tool of their will to modify the data directly (i.e. need not to export the data), in order to prevent information silos. In essence the data is on the user's machine and usually in simple formats.
+These capacities should be technically possible with malleable software. Ideally, it should also have no problems of cloud apps by being local-first[@LocalfirstSoftwareYou2019]. 
 
 When computers were first born, many people dreamed of bicycles for the mind. But for various reasons now there are fewer bicycles and more airplanes.[@littDynamicDocumentsPersonal2024] We still need to build more airplanes for massive and complex data systems. But for the goal of building an ecosystem where new members – who are very short on human resources – can still benefit, supporting barefoot developers to build homecooked software should be the way[@appletonHomecookedSoftwareBarefoot].
 

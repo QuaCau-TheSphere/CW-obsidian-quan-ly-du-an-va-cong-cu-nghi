@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-03-11T14:35
-updated: 2026-12-06T01:39
+updated: 2026-12-29T17:25
 description: Liệu có những công việc nào mà làm đa nhiệm được tốt không?
 cssclasses:
   - wide-table
@@ -185,3 +185,11 @@ Nghe nhạc
 - Cần nhìn liên tục: du ký, game, thể thao cạnh tranh, video nhạc, biểu diễn sân khấu vận động, phim, nghệ thuật 
 - Không cần nhìn liên tục: thể thao sức bền, phong cảnh, nhạc minh họa bằng trang, biểu diễn ngồi một chỗ
 - Không cần nhìn, ngắt lúc nào cũng được: nhạc
+
+
+
+Các cấp độ tin nhắn:
+- Hoàn toàn không muốn nhận
+- Rảnh thì xem có gì vui
+- Thỉnh thoảng sẽ kiểm tra
+- Muốn được nhận 

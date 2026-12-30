@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-08-09T12:43
-updated: 2026-12-29T17:00
+updated: 2026-12-30T15:07
 ---
 Mình tên là Lý Minh Nhật, hiện đang sống ở phường Vĩnh Hội, TP.HCM. Mình muốn ứng cử tham gia vào ban điều hành ABG Alumni vì mình thấy rằng ABG Alumni hướng đến gắn kết và chia sẻ nguồn lực trong cộng đồng, và nó trùng với những gì mình đã và đang làm trong nhiều năm qua. Nếu được chấp nhận thì mình có thể làm chúng dưới danh nghĩa ABG Alumni, từ đó dễ tiếp cận được các nguồn lực của ABG Alumni hơn cũng như phục vụ cho ABG Alumni được tốt hơn. Mình chỉ muốn được làm điều mình muốn làm; được tham gia vào ban điều hành hay không không quan trọng, dù tất nhiên là sẽ hữu ích.
 
@@ -96,6 +96,13 @@ Giai đoạn 2: Làm các hoạt động cụ thể
 > - [Khi một người dành thời gian để làm một điều đúng ở hiện tại, họ là một người cầu toàn không có khả năng ưu tiên. Còn khi một người dành thời gian làm một điều đúng trong quá khứ, họ là nghệ nhân bậc thầy với tầm nhìn xa trông rộng](../../Qu%E1%BA%A3n%20l%C3%BD%20d%E1%BB%B1%20%C3%A1n,%20ph%C3%A1t%20tri%E1%BB%83n%20s%E1%BA%A3n%20ph%E1%BA%A9m,%20x%C3%A2y%20d%E1%BB%B1ng%20t%E1%BB%95%20ch%E1%BB%A9c/C%C3%B4ng%20vi%E1%BB%87c/S%E1%BA%AFp%20x%E1%BA%BFp%20%C4%91%E1%BB%99%20%C6%B0u%20ti%C3%AAn/Khi%20m%E1%BB%99t%20ng%C6%B0%E1%BB%9Di%20d%C3%A0nh%20th%E1%BB%9Di%20gian%20l%C3%A0m%20m%E1%BB%99t%20%C4%91i%E1%BB%81u%20%C4%91%C3%BAng%20trong%20qu%C3%A1%20kh%E1%BB%A9,%20h%E1%BB%8D%20l%C3%A0%20ngh%E1%BB%87%20nh%C3%A2n%20b%E1%BA%ADc%20th%E1%BA%A7y%20v%E1%BB%9Bi%20t%E1%BA%A7m%20nh%C3%ACn%20xa%20tr%C3%B4ng%20r%E1%BB%99ng.md)
 
 > [!info]- Mình sẽ lập nhóm thế nào?
+> **CHỦ TỊCH VÀ BAN ĐIỀU HÀNH ABG ALUMNI CÓ NÊN NHẬN THÙ LAO CỐ ĐỊNH?**
+>
+> Theo bạn, Chủ tịch, Phó chủ tịch và các thành viên ban điều hành có nên nhận thù lao để vận hành ABG Alumni?
+>
+> Nếu không nhận thù lao, bạn nghĩ làm sao để các thành viên có động lực để cam kết và vận hành ABG Alumni trong khi họ đều đã có công việc riêng. Alumni có nên thuê một người điều phối bán thời gian, thuê theo đầu việc, hay tiếp tục vận hành bằng tinh thần tự nguyện?
+>
+> Nếu bạn cho rằng nên trả thù lao, thì bạn sẽ trả thù lao bằng nguồn nào, theo hình thức nào (theo vị trí hay dự án)?
 
 > [!info]- Nếu có xung đột về quan điểm xảy ra thì mình sẽ xử lý thế nào? 
 
